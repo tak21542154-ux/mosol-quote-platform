@@ -11,7 +11,7 @@
     { id: 'insurance', label: '보험' },
     { id: 'operating', label: '운영 서비스' },
     { id: 'amenity', label: '소모품·어메니티' },
-    { id: 'fb', label: 'F&B' }
+    { id: 'fb', label: '호텔토랑' }
   ];
 
   const products = [
@@ -198,14 +198,14 @@
       note: '최소 수량·포장 단위 상담'
     },
     {
-      id: 'breakfast-ops', cat: 'fb', catLabel: 'F&B', name: '호텔토랑 조식 운영',
+      id: 'breakfast-ops', cat: 'fb', catLabel: '호텔토랑', name: '호텔토랑 조식 운영',
       desc: '조식 메뉴·운영·인력을 숙소 규모에 맞춰 제안합니다.',
       price: null, priceLabel: '운영 상담', mode: '위탁·상담',
-      image: null, icon: 'cup', badge: 'F&B',
+      image: null, icon: 'cup', badge: '호텔토랑',
       note: '객실 수·운영 방식 상담'
     },
     {
-      id: 'lounge-coffee', cat: 'fb', catLabel: 'F&B', name: '라운지 커피·티',
+      id: 'lounge-coffee', cat: 'fb', catLabel: '호텔토랑', name: '라운지 커피·티',
       desc: '로비·라운지 음료 운영과 소모품 공급을 함께 설계합니다.',
       price: 2500, priceLabel: '월 2,500원~', mode: '공급·운영',
       image: null, icon: 'cup', badge: '라운지',

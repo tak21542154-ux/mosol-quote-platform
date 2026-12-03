@@ -82,6 +82,10 @@ ul { margin: 0; padding: 0; list-style: none; }
 .p-nav { display: flex; align-items: center; gap: 3px; margin-left: auto; }
 .p-nav > a, .nav-package { position: relative; display: inline-flex; align-items: center; gap: 5px; min-height: 38px; padding: 0 10px; border: 0; background: transparent; color: var(--ink-2); font-size: 12px; font-weight: 700; white-space: nowrap; }
 .p-nav > a:hover, .nav-package:hover { color: var(--orange); }
+.nav-hotel-torang { padding: 0 7px !important; }
+.nav-hotel-torang img { display: block; width: auto; height: 26px; }
+.mobile-nav a.mobile-sub { padding-left: 16px; color: var(--muted); font-size: 12px; }
+.mobile-nav a.mobile-sub span { color: var(--muted-2); }
 .nav-package-wrap { display: inline-flex; align-items: stretch; border-radius: 8px; background: var(--ink); color: var(--card); overflow: hidden; }
 .nav-package { min-height: 38px; padding: 0 5px 0 12px; border-radius: 0; background: transparent; color: var(--card); }
 .nav-package:hover { background: transparent; color: var(--lime); }

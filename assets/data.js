@@ -577,17 +577,23 @@
   const carriers = [
     {
       id: 'lg', name: 'LG U+', note: '기획 예시 단가',
+      support: '30회선 이상 회선당 25만원 지원 · 1년 내 해지 시 반환',
       plans: [
         { id: 'lg500', name: '객실 인터넷 500MB', desc: '유선 + 객실 Wi-Fi', price: 11000, cardEligible: true },
         { id: 'lg1g', name: '객실 인터넷 1G', desc: '유선 1G + 객실 Wi-Fi', price: 15000, cardEligible: true }
       ],
       addons: [
         { id: 'wifi7', name: 'Wi-Fi 7 공유기', desc: '객실당 공유기', price: 7700, cardEligible: true },
-        { id: 'iptv', name: 'IPTV 15,400', desc: '객실 TV 요금', price: 15400, cardEligible: true }
+        { id: 'iptv', name: 'IPTV 실속형', desc: '객실 TV 요금', price: 15400, cardEligible: true },
+        { id: 'uhd3', name: 'UHD3 셋톱', desc: '객실당 셋톱', price: 2000, cardEligible: true },
+        { id: 'adult', name: '성인방송', desc: '3년 약정 시 무료', price: 0, cardEligible: false },
+        { id: 'l2', name: 'L2 스위치 임대', desc: '21객실당 1대 · 상담', price: null, cardEligible: true },
+        { id: 'static', name: '고정 IP', desc: '프런트·업무용 회선', price: null, cardEligible: true }
       ]
     },
     {
       id: 'sk', name: 'SK브로드밴드', note: '상담 견적',
+      support: '회선·약정 조건에 따라 지원금 상담',
       plans: [
         { id: 'sk500', name: '객실 인터넷 500MB', desc: '유선 + Wi-Fi', price: null, cardEligible: true },
         { id: 'sk1g', name: '객실 인터넷 1G', desc: '유선 1G + Wi-Fi', price: null, cardEligible: true }
@@ -595,11 +601,15 @@
       addons: [
         { id: 'wifi6', name: 'Wi-Fi 6 공유기', desc: '객실당 공유기', price: null, cardEligible: true },
         { id: 'iptv', name: 'IPTV', desc: '객실 TV 요금', price: null, cardEligible: true },
-        { id: 'static', name: '고정 IP', desc: '프런트·업무용 회선', price: null, cardEligible: true }
+        { id: 'static', name: '고정 IP', desc: '프런트·업무용 회선', price: null, cardEligible: true },
+        { id: 'phone', name: '대표전화', desc: '프런트 대표번호', price: null, cardEligible: true },
+        { id: 'adult', name: '성인방송', desc: '약정 조건 상담', price: 0, cardEligible: false },
+        { id: 'l2', name: 'L2 스위치 임대', desc: '회선 구성 상담', price: null, cardEligible: true }
       ]
     },
     {
       id: 'kt', name: 'KT', note: '상담 견적',
+      support: '회선·약정 조건에 따라 지원금 상담',
       plans: [
         { id: 'kt500', name: '객실 인터넷 500MB', desc: '유선 + Wi-Fi', price: null, cardEligible: true },
         { id: 'kt1g', name: '객실 인터넷 1G', desc: '유선 1G + Wi-Fi', price: null, cardEligible: true }
@@ -607,7 +617,10 @@
       addons: [
         { id: 'wifi6', name: 'Wi-Fi 6 공유기', desc: '객실당 공유기', price: null, cardEligible: true },
         { id: 'iptv', name: 'IPTV', desc: '객실 TV 요금', price: null, cardEligible: true },
-        { id: 'phone', name: '대표전화', desc: '프런트 대표번호', price: null, cardEligible: true }
+        { id: 'phone', name: '대표전화', desc: '프런트 대표번호', price: null, cardEligible: true },
+        { id: 'static', name: '고정 IP', desc: '프런트·업무용 회선', price: null, cardEligible: true },
+        { id: 'adult', name: '성인방송', desc: '약정 조건 상담', price: 0, cardEligible: false },
+        { id: 'l2', name: 'L2 스위치 임대', desc: '회선 구성 상담', price: null, cardEligible: true }
       ]
     }
   ];
@@ -691,7 +704,12 @@
           purifier: { id: 'CHP7211N', opt: 'visit36' },
           air: { id: 'AP2023K', opt: 'visit36' },
           bidet: null,
-          massage: { id: 'MCB03', opt: 'visit60' }
+          massage: { id: 'MCB03', opt: 'visit60' },
+          lighting: { id: 'LIGHT_MOOD', opt: 'visit36' },
+          speaker: { id: 'SPK_HOTEL', opt: 'visit36' },
+          aircon: { id: 'AC_STAND', opt: 'visit36' },
+          refrigerator: { id: 'MINIBAR45', opt: 'visit36' },
+          kitchen: { id: 'COFFEE_MACHINE', opt: 'visit36' }
         },
         services: { linen: false, care: false, network: false, fnb: false },
         extras: []
@@ -710,7 +728,29 @@
     { id: 'gym', label: '헬스시설', pyeong: 30, grade: '공용', count: 0 },
     { id: 'sauna', label: '사우나', pyeong: 20, grade: '공용', count: 0 },
     { id: 'pool', label: '수영장', pyeong: 40, grade: '공용', count: 0 },
-    { id: 'spa', label: '스파', pyeong: 20, grade: '공용', count: 0 },
+    {
+      id: 'spa', label: '스파', pyeong: 20, grade: '공용', count: 0,
+      config: {
+        rental: {
+          purifier: { id: 'CHPI7400N', opt: 'visit36' },
+          air: { id: 'AP2023K', opt: 'visit36' },
+          bidet: null,
+          massage: null,
+          lighting: { id: 'LIGHT_INDIRECT', opt: 'visit36' },
+          speaker: null,
+          aircon: { id: 'AC_STAND', opt: 'visit36' },
+          refrigerator: { id: 'MINIBAR45', opt: 'visit36' },
+          laundry: { id: 'WASH15', opt: 'visit36' },
+          styler: null,
+          cleaner: { id: 'CORDLESS_CLEAN', opt: 'visit36' },
+          climate: { id: 'DEHUMIDIFIER', opt: 'visit36' },
+          kitchen: null
+        },
+        services: { linen: false, care: false, network: false, fnb: false },
+        extras: []
+      },
+      tv: null
+    },
     { id: 'meeting', label: '회의실', pyeong: 20, grade: '공용', count: 0 },
     { id: 'business', label: '비즈니스센터', pyeong: 10, grade: '공용', count: 0 },
     { id: 'event', label: '연회장', pyeong: 50, grade: '공용', count: 0 },
@@ -792,7 +832,7 @@
     linen: { name: '린넨', desc: '시트·타월·베개커버 공급', ico: 'i-bed', from: 9900 },
     network: { name: '통신·인터넷', desc: 'LG U+ 객실 Wi-Fi·회선', ico: 'i-tv', from: 11000 },
     care: { name: '세탁·재고', desc: '수거·세탁·재고관리 구독', ico: 'i-wash', from: 6900 },
-    fnb: { name: 'F&B', desc: '호텔토랑 조식 운영', ico: 'i-cup', from: 7000 },
+    fnb: { name: '호텔토랑', desc: '호텔토랑 조식 운영', ico: 'i-cup', from: 7000 },
     aircon: { name: '에어컨', desc: '객실·공용 시스템/스탠드', ico: 'i-air', from: null },
     lighting: { name: '조명', desc: '무드등·간접조명', ico: 'i-air', from: null },
     speaker: { name: '스피커', desc: '객실용·프리미엄·사운드바', ico: 'i-tv', from: null },

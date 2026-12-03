@@ -55,7 +55,7 @@
   function loadState() {
     let base = C.defaultState();
     let saved = null;
-    try { saved = JSON.parse(localStorage.getItem('mosol.quote.v1') || 'null'); } catch (err) { saved = null; }
+    try { saved = JSON.parse(localStorage.getItem('mosol.quote.v2') || 'null'); } catch (err) { saved = null; }
     if (saved) base = C.normalizeState(saved);
 
     const params = new URLSearchParams(window.location.search);
@@ -97,7 +97,7 @@
   }
 
   function save() {
-    try { localStorage.setItem('mosol.quote.v1', JSON.stringify(state)); } catch (err) { /* storage unavailable */ }
+    try { localStorage.setItem('mosol.quote.v2', JSON.stringify(state)); } catch (err) { /* storage unavailable */ }
   }
 
   function ensureActive() {
@@ -172,7 +172,7 @@
             '<div class="room-price"><b>' + C.won(monthly) + '</b><span>' + (room.count ? '월 · ' + room.count + '곳' : '미선택') + '</span></div>' +
             '<button class="room-remove" type="button" data-remove-common="' + room.id + '" aria-label="' + room.label + ' 삭제">×</button>' +
           '</div>';
-      }).join('') : '<p class="common-empty">공용시설을 추가하면 로비·커뮤니티·안내데스크의 가전을 따로 견적합니다.</p>';
+      }).join('') : '<p class="common-empty">공용시설을 추가하면 로비·커뮤니티·스파의 가전을 따로 견적합니다.</p>';
     }
     const templateEl = $('[data-common-template]');
     if (templateEl) {
@@ -212,7 +212,10 @@
     const isCommon = room.kind === 'common';
     const baseRoom = D.rooms.find(function (r) { return r.id === room.id; });
     const baseCommon = D.commonTemplates.find(function (t) { return 'c_' + t.id === room.id || t.id === room.templateId; });
-    let defaultCfg = baseRoom ? C.clone(baseRoom.config) : (baseCommon ? C.clone(baseCommon.config) : C.recommendConfig(room.pyeong, room.kind));
+    let defaultCfg;
+    if (baseRoom && baseRoom.config) defaultCfg = C.clone(baseRoom.config);
+    else if (baseCommon && baseCommon.config) defaultCfg = C.clone(baseCommon.config);
+    else defaultCfg = C.recommendConfig(room.pyeong, room.kind);
     if (baseCommon && baseCommon.tv !== undefined) defaultCfg.tv = baseCommon.tv ? C.clone(baseCommon.tv) : null;
     defaultCfg = C.normalizeConfig(defaultCfg, room);
     const customized = JSON.stringify(cfg) !== JSON.stringify(defaultCfg);
@@ -236,7 +239,7 @@
     categories.push({ id: 'kitchen', label: '주방가전' });
     categories.push({ id: 'extras', label: '추가 상품' });
     const activeCat = openCat && categories.some(function (c) { return c.id === openCat; }) ? openCat : null;
-    const slots = ['tv', 'purifier', 'air', 'aircon'].concat(isCommon ? [] : ['bidet']).concat(['lighting', 'speaker', 'massage']);
+    const slots = ['tv', 'purifier', 'air', 'aircon'].concat(isCommon ? ['refrigerator', 'laundry', 'cleaner', 'climate', 'kitchen'] : ['bidet']).concat(['lighting', 'speaker', 'massage']);
     const unitLabel = isCommon ? '곳' : '실';
     const configTag = activeCat ? '구성 편집' : (customized ? '수정한 구성' : (isCommon ? '공용 추천' : '추천 패키지'));
 
@@ -367,6 +370,7 @@
           '<b>' + p.name + '</b><span>' + p.desc + '</span><em>' + C.priceText(p.price) + '</em>' +
         '</button>';
       }).join('') + '</div>' +
+      (carrier.support ? '<p class="network-support">' + carrier.support + '</p>' : '') +
       '<div class="network-addons"><b>지원 서비스</b>' + carrier.addons.map(function (a) {
         const on = (net.addons || []).indexOf(a.id) !== -1;
         return '<label class="network-addon"><input type="checkbox" data-addon="' + a.id + '"' + (on ? ' checked' : '') + '><span>' + a.name + '<small>' + a.desc + '</small></span><em>' + C.priceText(a.price) + '</em></label>';

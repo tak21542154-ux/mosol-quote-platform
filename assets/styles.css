@@ -1450,6 +1450,7 @@ h1, h2, h3, h4 { text-wrap: balance; }
 .network-plan span { font-size: 9px; color: var(--muted-2); }
 .network-plan em { font-family: var(--num); font-style: normal; font-size: 13px; font-weight: 600; }
 .network-plan.is-selected { border-color: var(--accent); background: #f6fcf9; box-shadow: inset 0 0 0 1px var(--accent); }
+.network-support { margin: 9px 0 0; padding: 8px 10px; border: 1px solid var(--line); border-radius: 7px; background: var(--paper); color: var(--muted); font-size: 9px; line-height: 1.55; }
 .network-addons { margin-top: 12px; }
 .network-addons > b { display: block; margin-bottom: 5px; font-size: 11px; }
 .network-addon { display: flex; align-items: center; gap: 7px; padding: 7px 0; border-top: 1px solid var(--line); font-size: 10px; }
