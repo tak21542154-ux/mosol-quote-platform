@@ -92,16 +92,13 @@ ul { margin: 0; padding: 0; list-style: none; }
 .nav-mega-toggle { display: grid; place-items: center; width: 27px; border: 0; border-left: 1px solid rgba(255,255,255,.16); background: transparent; color: rgba(255,253,248,.72); }
 .nav-mega-toggle:hover { background: rgba(255,255,255,.08); color: var(--lime); }
 .nav-mega-toggle .chev { width: 12px; height: 12px; stroke: currentColor; fill: none; stroke-width: 1.8; }
-.affiliate-strip { display: flex; align-items: center; justify-content: center; gap: 2px; flex: 1 1 auto; min-width: 0; }
-.affiliate { display: inline-flex; align-items: center; gap: 6px; padding: 4px 7px; border-radius: 7px; color: var(--ink-2); white-space: nowrap; }
-.affiliate:hover { background: var(--paper); color: var(--ink); }
-.affiliate b { font-size: 10px; font-weight: 750; letter-spacing: -.02em; }
-.affiliate-mark { display: grid; place-items: center; width: 24px; height: 24px; border-radius: 6px; color: #fff; flex: 0 0 auto; }
-.affiliate-mark svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
-.affiliate-mark.is-ilbo { background: #2f6b4f; }
-.affiliate-mark.is-cabinet { background: #375b45; }
-.affiliate-mark.is-jibaein { background: #1e3a5f; }
-.affiliate.is-image img { display: block; width: auto; height: 28px; max-width: 80px; object-fit: contain; }
+.affiliate-strip { display: flex; align-items: center; justify-content: center; gap: 0; flex: 1 1 auto; min-width: 0; }
+.affiliate { display: inline-flex; flex-direction: column; align-items: flex-start; gap: 0; padding: 2px 12px; border-left: 1px solid var(--line); color: var(--ink); white-space: nowrap; }
+.affiliate:first-child { border-left: 0; padding-left: 4px; }
+.affiliate b { font-size: 12px; font-weight: 800; line-height: 1.2; letter-spacing: -.04em; }
+.affiliate small { margin-top: 2px; color: var(--muted-2); font-family: var(--num); font-size: 7px; font-weight: 600; letter-spacing: .1em; line-height: 1.1; }
+.affiliate:hover b { color: var(--accent); }
+.affiliate.is-current b { color: var(--accent); }
 .header-subnav { border-top: 1px solid var(--line); background: rgba(255,253,248,.98); }
 .header-subnav-inner { display: flex; align-items: center; justify-content: center; min-height: 46px; }
 .header-subnav .p-nav { margin: 0 auto; }
@@ -353,9 +350,9 @@ ul { margin: 0; padding: 0; list-style: none; }
 /* responsive */
 @media (max-width: 1180px) {
   .p-brand img { width: 124px; }
-  .affiliate b { display: none; }
-  .affiliate { padding: 4px 3px; }
-  .affiliate.is-image img { height: 24px; max-width: 68px; }
+  .affiliate { padding: 2px 7px; }
+  .affiliate b { font-size: 11px; }
+  .affiliate small { display: none; }
   .p-nav > a, .nav-package { padding-left: 7px; padding-right: 3px; font-size: 11px; }
   .nav-package-wrap { flex: 0 0 auto; }
   .header-phone { display: none; }

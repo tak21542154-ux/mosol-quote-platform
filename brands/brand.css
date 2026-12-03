@@ -1,0 +1,54 @@
+/* 모두의 솔루션 — 계열사 브랜드 홈 */
+.brand-hero {
+  padding: 72px 0 64px;
+  border-bottom: 1px solid var(--line);
+  background: linear-gradient(180deg, #ffffff 0%, #f7f8f9 100%);
+}
+.brand-hero-grid { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(320px, .92fr); gap: 52px; align-items: center; }
+.brand-hero .eyebrow { color: var(--brand); }
+.brand-hero .eyebrow::before { background: var(--brand); }
+.brand-hero h1 { max-width: 760px; margin-top: 17px; font-size: clamp(40px, 5.2vw, 70px); line-height: 1.01; letter-spacing: -.065em; }
+.brand-hero h1 em { font-style: normal; color: var(--brand); }
+.brand-hero p { max-width: 600px; margin-top: 20px; color: var(--muted); font-size: 14px; line-height: 1.8; }
+.brand-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 25px; }
+.brand-hero-card {
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--card);
+  box-shadow: 0 24px 55px -45px rgba(17,24,39,.35);
+}
+.brand-card-kicker { color: var(--brand); font-family: var(--num); font-size: 9px; letter-spacing: .16em; }
+.brand-stats { display: grid; gap: 0; margin-top: 16px; }
+.brand-stat { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; border-top: 1px solid var(--line); font-size: 11px; }
+.brand-stat span { color: var(--muted); }
+.brand-stat b { color: var(--ink); font-size: 12px; text-align: right; }
+.brand-hero-card small { display: block; margin-top: 15px; padding-top: 13px; border-top: 1px solid var(--line); color: var(--muted-2); font-size: 9px; line-height: 1.55; }
+.brand-section { padding: 74px 0; border-top: 1px solid var(--line); }
+.brand-section-soft { background: var(--card); }
+.brand-section-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 30px; margin-bottom: 30px; }
+.brand-section-head h2 { max-width: 720px; margin-top: 10px; font-size: clamp(30px, 3.8vw, 50px); line-height: 1.05; letter-spacing: -.06em; }
+.brand-section-head p { max-width: 400px; color: var(--muted); font-size: 11px; line-height: 1.75; }
+.brand-card-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.brand-info-card { min-height: 190px; padding: 22px; border: 1px solid var(--line); border-radius: 14px; background: var(--paper); }
+.brand-info-card span { color: var(--brand); font-family: var(--num); font-size: 9px; letter-spacing: .1em; }
+.brand-info-card h3 { margin-top: 12px; font-size: 16px; letter-spacing: -.03em; }
+.brand-info-card p { margin-top: 8px; color: var(--muted); font-size: 10px; line-height: 1.7; }
+.brand-service-list { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 10px; }
+.brand-service { display: flex; align-items: flex-start; gap: 12px; padding: 18px; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
+.brand-service-num { display: grid; place-items: center; flex: 0 0 auto; width: 28px; height: 28px; border-radius: 50%; background: var(--brand); color: #fff; font-family: var(--num); font-size: 10px; }
+.brand-service b { display: block; font-size: 12px; }
+.brand-service p { margin-top: 4px; color: var(--muted); font-size: 10px; line-height: 1.6; }
+.brand-foot-note { margin-top: 30px; padding: 16px 18px; border: 1px solid var(--line); border-radius: 10px; background: var(--paper); color: var(--muted); font-size: 9px; line-height: 1.65; }
+.brand-foot-note b { color: var(--ink); }
+@media (max-width: 980px) {
+  .brand-hero-grid { grid-template-columns: 1fr; gap: 28px; }
+  .brand-section-head { align-items: flex-start; flex-direction: column; gap: 12px; }
+  .brand-card-grid, .brand-service-list { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 700px) {
+  .brand-hero { padding: 46px 0 44px; }
+  .brand-section { padding: 52px 0; }
+  .brand-card-grid, .brand-service-list { grid-template-columns: 1fr; }
+  .brand-hero h1 { font-size: clamp(34px, 9vw, 50px); }
+}
