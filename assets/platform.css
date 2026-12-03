@@ -103,8 +103,8 @@ ul { margin: 0; padding: 0; list-style: none; }
 .affiliate-mark.is-jibaein { background: #1e3a5f; }
 .affiliate.is-image img { display: block; width: auto; height: 28px; max-width: 80px; object-fit: contain; }
 .header-subnav { border-top: 1px solid var(--line); background: rgba(255,253,248,.98); }
-.header-subnav-inner { display: flex; align-items: center; min-height: 46px; }
-.header-subnav .p-nav { margin-left: 0; }
+.header-subnav-inner { display: flex; align-items: center; justify-content: center; min-height: 46px; }
+.header-subnav .p-nav { margin: 0 auto; }
 .header-actions { display: flex; align-items: center; gap: 10px; flex: 0 0 auto; }
 .header-phone { font-family: var(--num); font-size: 14px; font-weight: 600; letter-spacing: .02em; }
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 42px; padding: 0 17px; border: 1px solid transparent; border-radius: 8px; font-size: 12px; font-weight: 750; line-height: 1.2; transition: transform .18s ease, background .18s ease, border-color .18s ease, color .18s ease; }
