@@ -56,3 +56,15 @@
 /* orphan control for brand home pages */
 .brand-hero h1, .brand-section-head h2, .brand-info-card h3, .brand-service b { text-wrap: balance; }
 .brand-hero p, .brand-section-head p, .brand-info-card p, .brand-service p, .brand-hero-card small { text-wrap: balance; }
+/* brand imagery */
+.brand-hero-photo { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 10px; margin-bottom: 14px; background: var(--paper-2); }
+.brand-gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; align-items: start; }
+.brand-shot { overflow: hidden; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
+.brand-shot img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; background: var(--paper-2); }
+.brand-shot.is-screen img { object-fit: cover; }
+.brand-shot figcaption { padding: 12px 14px 13px; color: var(--muted); font-size: 10px; line-height: 1.55; }
+.brand-shot figcaption b { display: block; color: var(--ink); font-size: 12px; }
+@media (max-width: 760px) { .brand-gallery { grid-template-columns: 1fr; } }
+.brand-shot.is-wide { grid-column: 1 / -1; }
+.brand-shot.is-wide img { aspect-ratio: 3 / 1; object-fit: contain; background: #fff; padding: 10px; }
+@media (max-width: 760px) { .brand-shot.is-wide { grid-column: auto; } .brand-shot.is-wide img { aspect-ratio: 3 / 1; } }

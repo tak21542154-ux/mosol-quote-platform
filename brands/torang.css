@@ -1,0 +1,113 @@
+/* 호텔토랑 — F&B 솔루션 상세 */
+.torang-hero-media { overflow: hidden; border: 1px solid var(--line); border-top: 3px solid var(--accent); border-radius: 14px; background: var(--card); box-shadow: 0 24px 55px -42px rgba(17,24,39,.4); }
+.torang-hero-media img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: #080808; }
+.torang-hero-media figcaption { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 13px 15px; color: var(--muted); font-size: 10px; }
+.torang-hero-media figcaption b { color: var(--ink); font-size: 11px; }
+.torang-quote { padding: 22px; border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 12px; background: var(--card); }
+.torang-quote b { display: block; color: var(--accent); font-family: var(--num); font-size: 11px; letter-spacing: .08em; }
+.torang-quote p { margin-top: 8px; color: var(--ink-2); font-size: 12px; line-height: 1.75; }
+.torang-quote small { display: block; margin-top: 8px; color: var(--muted); font-size: 9px; }
+
+.torang-reason-grid { display: grid; grid-template-columns: repeat(5, minmax(0,1fr)); gap: 8px; }
+.torang-reason { padding: 15px; border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+.torang-reason b { display: block; color: var(--accent); font-family: var(--num); font-size: 22px; font-weight: 600; line-height: 1; }
+.torang-reason span { display: block; margin-top: 7px; color: var(--ink); font-size: 10px; line-height: 1.5; }
+.torang-reason small { display: block; margin-top: 4px; color: var(--muted); font-size: 8px; }
+.torang-solution-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 10px; }
+.torang-solution-card { overflow: hidden; border: 1px solid var(--line); border-radius: 14px; background: #fff; }
+.torang-solution-card img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: #080808; }
+.torang-solution-card div { padding: 18px; }
+.torang-solution-card h3 { font-size: 18px; letter-spacing: -.04em; }
+.torang-solution-card p { margin-top: 7px; color: var(--ink-2); font-size: 11px; line-height: 1.7; }
+.torang-solution-card small { display: block; margin-top: 10px; color: var(--accent); font-size: 9px; font-weight: 700; }
+
+.torang-strength-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.torang-strength { display: flex; gap: 14px; padding: 20px; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
+.torang-strength b { flex: 0 0 auto; color: var(--accent); font-family: var(--num); font-size: 20px; line-height: 1; }
+.torang-strength h3 { font-size: 15px; letter-spacing: -.03em; }
+.torang-strength p { margin-top: 5px; color: var(--ink-2); font-size: 11px; line-height: 1.65; }
+
+.torang-review-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 10px; }
+.torang-review-card { overflow: hidden; border: 1px solid var(--line); border-radius: 14px; background: #fff; }
+.torang-review-card img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: contain; background: var(--paper-2); }
+.torang-review-card figcaption { padding: 13px 15px; color: var(--muted); font-size: 10px; }
+.torang-review-card figcaption b { display: block; color: var(--ink); font-size: 12px; }
+
+.torang-award { display: grid; grid-template-columns: 280px 1fr; gap: 24px; align-items: center; padding: 22px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
+.torang-award img { width: 100%; border-radius: 10px; }
+.torang-award h3 { font-size: 24px; letter-spacing: -.04em; }
+.torang-award p { margin-top: 9px; color: var(--ink-2); font-size: 12px; line-height: 1.7; }
+.torang-award small { display: block; margin-top: 9px; color: var(--accent); font-size: 10px; font-weight: 700; }
+
+.torang-menu-tabs { position: relative; }
+.torang-menu-tabs > input { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+.torang-menu-labels { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+.torang-menu-labels label { padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); font-size: 11px; font-weight: 650; cursor: pointer; }
+.torang-menu-panels > .torang-menu-panel { display: none; }
+#tmenu1:checked ~ .torang-menu-labels label[for="tmenu1"],
+#tmenu2:checked ~ .torang-menu-labels label[for="tmenu2"],
+#tmenu3:checked ~ .torang-menu-labels label[for="tmenu3"] { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+#tmenu1:checked ~ .torang-menu-panels #tpanel1,
+#tmenu2:checked ~ .torang-menu-panels #tpanel2,
+#tmenu3:checked ~ .torang-menu-panels #tpanel3 { display: block; }
+.torang-menu-panel { padding: 18px; border: 1px solid var(--line); border-radius: 14px; background: #fff; }
+.torang-menu-gallery { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 7px; }
+.torang-menu-gallery figure { overflow: hidden; border: 1px solid var(--line); border-radius: 9px; background: #0b0b0b; }
+.torang-menu-gallery img { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; }
+.torang-menu-gallery figcaption { padding: 7px 8px 8px; color: var(--ink); font-size: 9px; line-height: 1.4; }
+.torang-menu-list { columns: 2; column-gap: 26px; margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line); }
+.torang-menu-list li { break-inside: avoid; padding: 3px 0; color: var(--ink-2); font-size: 10px; line-height: 1.5; }
+.torang-menu-list li::before { content: "·"; margin-right: 6px; color: var(--accent); }
+
+.torang-order { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; align-items: stretch; }
+.torang-order-img { overflow: hidden; border: 1px solid var(--line); border-radius: 14px; background: var(--paper-2); }
+.torang-order-img img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.torang-order-steps { display: grid; gap: 7px; }
+.torang-order-step { display: flex; gap: 12px; padding: 13px 15px; border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+.torang-order-step b { flex: 0 0 auto; color: var(--accent); font-family: var(--num); font-size: 11px; }
+.torang-order-step span { color: var(--ink); font-size: 11px; line-height: 1.55; }
+.torang-order-step small { display: block; margin-top: 2px; color: var(--muted); font-size: 9px; }
+
+.torang-promo-grid { display: grid; grid-template-columns: 1.2fr .9fr .9fr; gap: 10px; }
+.torang-promo { overflow: hidden; border: 1px solid var(--line); border-radius: 14px; background: #fff; }
+.torang-promo img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: var(--paper-2); }
+.torang-promo div { padding: 15px; }
+.torang-promo h3 { font-size: 14px; }
+.torang-promo p { margin-top: 4px; color: var(--ink-2); font-size: 10px; line-height: 1.6; }
+
+.torang-qna-grid { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 8px; }
+.torang-qna-grid a { display: block; }
+.torang-qna-grid img { display: block; width: 100%; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
+.torang-qna-note { margin-top: 12px; color: var(--muted); font-size: 9px; }
+
+.torang-contact { display: grid; grid-template-columns: .9fr 1.1fr; gap: 36px; align-items: start; }
+.torang-contact-copy h2 { margin-top: 11px; font-size: clamp(30px, 4vw, 48px); line-height: 1.08; letter-spacing: -.06em; }
+.torang-contact-copy h2 em { color: var(--accent); font-style: normal; }
+.torang-contact-copy p { margin-top: 12px; color: var(--muted); font-size: 12px; line-height: 1.75; }
+.torang-contact-copy .torang-phone { display: block; margin-top: 20px; color: var(--ink); font-family: var(--num); font-size: 26px; font-weight: 600; }
+.torang-form-card { padding: 22px; border: 1px solid var(--line); border-radius: 14px; background: #fff; }
+.torang-form-card .form-grid { gap: 9px; }
+.torang-form-card .form-field label { font-size: 10px; }
+.torang-form-card .form-field input, .torang-form-card .form-field select, .torang-form-card .form-field textarea { min-height: 38px; font-size: 11px; }
+.torang-form-card .form-check { display: flex; align-items: flex-start; gap: 7px; margin-top: 12px; color: var(--muted); font-size: 9px; line-height: 1.5; }
+.torang-form-card .form-check input { margin-top: 2px; }
+.torang-form-success { display: none; padding: 24px 6px; text-align: center; }
+.torang-form-success.is-on { display: block; }
+.torang-form-success b { display: block; color: var(--ink); font-size: 17px; }
+.torang-form-success p { margin-top: 6px; color: var(--muted); font-size: 11px; line-height: 1.6; }
+
+@media (max-width: 1080px) {
+  .torang-reason-grid { grid-template-columns: repeat(3, minmax(0,1fr)); }
+  .torang-promo-grid { grid-template-columns: 1fr 1fr; }
+  .torang-promo:last-child { grid-column: 1 / -1; }
+  .torang-qna-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+}
+@media (max-width: 760px) {
+  .torang-reason-grid, .torang-solution-grid, .torang-review-grid, .torang-strength-grid, .torang-order, .torang-promo-grid, .torang-contact { grid-template-columns: 1fr; }
+  .torang-promo:last-child { grid-column: auto; }
+  .torang-award { grid-template-columns: 1fr; }
+  .torang-menu-gallery { grid-template-columns: 1fr 1fr; }
+  .torang-menu-list { columns: 1; }
+  .torang-qna-grid { grid-template-columns: 1fr 1fr; }
+  .torang-form-card { padding: 18px; }
+}

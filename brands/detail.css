@@ -243,3 +243,12 @@
 @media (max-width: 760px) { .detail-ota { align-items: flex-start; flex-direction: column; gap: 4px; } }
 
 .detail-timeline-row em { text-wrap: balance; }
+/* reference-image gallery */
+.detail-gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; align-items: start; }
+.detail-shot { overflow: hidden; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
+.detail-shot img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; background: var(--paper-2); }
+.detail-shot.is-screen img { object-fit: cover; }
+.detail-shot.is-tall img { aspect-ratio: 16 / 10; object-fit: cover; }
+.detail-shot figcaption { padding: 12px 14px 13px; color: var(--muted); font-size: 10px; line-height: 1.55; }
+.detail-shot figcaption b { display: block; color: var(--ink); font-size: 12px; }
+@media (max-width: 760px) { .detail-gallery { grid-template-columns: 1fr; } }
