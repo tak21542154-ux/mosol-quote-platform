@@ -252,3 +252,7 @@
 .detail-shot figcaption { padding: 12px 14px 13px; color: var(--muted); font-size: 10px; line-height: 1.55; }
 .detail-shot figcaption b { display: block; color: var(--ink); font-size: 12px; }
 @media (max-width: 760px) { .detail-gallery { grid-template-columns: 1fr; } }
+
+.detail-gallery.is-four { grid-template-columns: repeat(4, minmax(0,1fr)); }
+@media (max-width: 1080px) { .detail-gallery.is-four { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 760px) { .detail-gallery.is-four { grid-template-columns: 1fr; } }

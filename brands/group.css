@@ -66,3 +66,15 @@
   .group-hero-card { align-items: flex-start; flex-direction: column; }
   .group-hero-card span { text-align: left; }
 }
+
+/* one slide per viewport */
+.group-page .detail-hero,
+.group-page .detail-section { display: flex; align-items: center; min-height: calc(100svh - 150px); padding-top: 48px; padding-bottom: 48px; }
+@media (max-width: 1080px) {
+  .group-page .detail-hero,
+  .group-page .detail-section { min-height: calc(100svh - 104px); }
+}
+@media (max-width: 760px) {
+  .group-page .detail-hero,
+  .group-page .detail-section { display: block; min-height: auto; }
+}
