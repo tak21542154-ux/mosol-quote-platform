@@ -59,7 +59,15 @@
     if (saved) base = C.normalizeState(saved);
 
     const params = new URLSearchParams(window.location.search);
-    const shared = params.get('state');
+    let shared = params.get('state');
+    if (!shared && window.location.hash) {
+      const hash = window.location.hash.replace(/^#/, '');
+      const hashParams = new URLSearchParams(hash);
+      shared = hashParams.get('state');
+      if (!shared && hash.charAt(0) === '{') {
+        try { shared = decodeURIComponent(hash); } catch (err) { shared = null; }
+      }
+    }
     if (shared) {
       try { base = C.normalizeState(JSON.parse(shared)); } catch (err) { /* ignore malformed state */ }
     }

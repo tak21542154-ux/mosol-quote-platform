@@ -142,7 +142,7 @@
       try {
         localStorage.setItem('mosol.quote.v1', json);
       } catch (err) { /* storage unavailable */ }
-      window.location.href = 'quote.html?state=' + encodeURIComponent(json);
+      window.location.href = 'quote.html#state=' + encodeURIComponent(json);
     });
   }
 
