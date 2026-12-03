@@ -1,0 +1,68 @@
+/* HS OPERATION GROUP — company intro */
+.group-hero-media { position: relative; overflow: hidden; border: 1px solid var(--line); border-top: 3px solid var(--accent); border-radius: 14px; background: var(--card); box-shadow: 0 24px 55px -42px rgba(17,24,39,.4); }
+.group-hero-media img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.group-hero-card { position: absolute; right: 16px; bottom: 16px; left: 16px; display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 14px 16px; border: 1px solid rgba(255,255,255,.22); border-radius: 10px; background: rgba(11,27,19,.78); color: #fff; backdrop-filter: blur(8px); }
+.group-hero-card b { display: block; font-family: var(--num); font-size: 24px; line-height: 1; }
+.group-hero-card small { display: block; margin-top: 4px; color: rgba(255,255,255,.65); font-size: 9px; }
+.group-hero-card span { color: rgba(255,255,255,.7); font-size: 10px; line-height: 1.5; text-align: right; }
+
+.group-service-grid { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 10px; }
+.group-service { min-height: 180px; padding: 20px; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
+.group-service span { color: var(--accent); font-family: var(--num); font-size: 9px; letter-spacing: .1em; }
+.group-service h3 { margin-top: 10px; font-size: 17px; letter-spacing: -.035em; }
+.group-service p { margin-top: 7px; color: var(--ink-2); font-size: 11px; line-height: 1.7; }
+.group-brand-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 10px; }
+.group-brand { padding: 19px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
+.group-brand small { color: var(--accent); font-family: var(--num); font-size: 8px; letter-spacing: .1em; }
+.group-brand h3 { margin-top: 7px; font-size: 16px; letter-spacing: -.035em; }
+.group-brand p { margin-top: 5px; color: var(--ink-2); font-size: 10px; line-height: 1.6; }
+.group-brand a { display: inline-flex; margin-top: 11px; color: var(--accent); font-size: 9px; font-weight: 700; }
+
+.group-chart { padding: 22px; border: 1px solid var(--line); border-radius: 14px; background: #fff; }
+.group-chart-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; }
+.group-chart-head b { font-size: 14px; }
+.group-chart-head small { color: var(--muted); font-size: 9px; }
+.group-bars { display: flex; align-items: flex-end; gap: 16px; height: 230px; margin-top: 22px; padding: 0 10px; border-bottom: 1px solid var(--line); }
+.group-bar { display: flex; flex: 1; flex-direction: column; align-items: center; justify-content: flex-end; gap: 7px; height: 100%; }
+.group-bar em { color: var(--ink); font-family: var(--num); font-size: 10px; font-style: normal; }
+.group-bar i { display: block; width: 100%; max-width: 64px; min-height: 18px; border-radius: 4px 4px 0 0; background: var(--accent); opacity: .85; }
+.group-bar:nth-child(2n) i { opacity: .55; }
+.group-bar span { color: var(--muted); font-family: var(--num); font-size: 9px; }
+.group-timeline { display: grid; grid-template-columns: repeat(6, minmax(0,1fr)); gap: 0; border-top: 1px solid var(--line); }
+.group-year { padding: 18px 14px 0 0; border-right: 1px solid var(--line); }
+.group-year:last-child { border-right: 0; }
+.group-year b { color: var(--accent); font-family: var(--num); font-size: 15px; }
+.group-year span { display: block; margin-top: 7px; color: var(--ink); font-size: 10px; font-weight: 700; }
+.group-year p { margin-top: 5px; color: var(--muted); font-size: 9px; line-height: 1.55; }
+.group-data-grid { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 10px; }
+.group-data { padding: 18px; border-top: 2px solid var(--accent); background: #fff; }
+.group-data b { display: block; color: var(--accent); font-family: var(--num); font-size: 9px; letter-spacing: .08em; }
+.group-data h3 { margin-top: 8px; font-size: 14px; }
+.group-data p { margin-top: 5px; color: var(--ink-2); font-size: 10px; line-height: 1.6; }
+.group-location { display: grid; grid-template-columns: .9fr 1.1fr; gap: 10px; }
+.group-map { display: grid; place-items: center; min-height: 270px; border: 1px solid var(--line); border-radius: 14px; background: radial-gradient(circle at 35% 35%, var(--accent-soft), var(--paper-2)); color: var(--muted); }
+.group-map div { text-align: center; }
+.group-map b { display: block; color: var(--ink); font-size: 16px; }
+.group-map span { display: block; margin-top: 5px; font-size: 10px; }
+.group-contact { padding: 24px; border: 1px solid var(--line); border-radius: 14px; background: #fff; }
+.group-contact h3 { font-size: 20px; letter-spacing: -.04em; }
+.group-contact p { margin-top: 7px; color: var(--ink-2); font-size: 11px; line-height: 1.7; }
+.group-contact a { display: inline-flex; margin-top: 13px; color: var(--accent); font-size: 11px; font-weight: 700; }
+.group-contact small { display: block; margin-top: 14px; color: var(--muted); font-size: 9px; line-height: 1.6; }
+
+@media (max-width: 1080px) {
+  .group-service-grid { grid-template-columns: 1fr 1fr; }
+  .group-brand-grid { grid-template-columns: 1fr 1fr; }
+  .group-timeline { grid-template-columns: 1fr 1fr 1fr; }
+  .group-data-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 760px) {
+  .group-service-grid, .group-brand-grid, .group-data-grid, .group-location { grid-template-columns: 1fr; }
+  .group-timeline { grid-template-columns: 1fr; }
+  .group-year { padding: 14px 0 14px; border-right: 0; border-top: 1px solid var(--line); }
+  .group-year:first-child { border-top: 0; }
+  .group-bars { gap: 7px; height: 190px; padding: 0 4px; }
+  .group-bar i { max-width: 42px; }
+  .group-hero-card { align-items: flex-start; flex-direction: column; }
+  .group-hero-card span { text-align: left; }
+}
