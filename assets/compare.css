@@ -2,9 +2,10 @@
 .cmp-hero {
   position: relative;
   overflow: hidden;
-  padding: 64px 0 54px;
-  background: #111827;
-  color: var(--card);
+  padding: 58px 0 50px;
+  border-bottom: 1px solid var(--line);
+  background: linear-gradient(180deg, #ffffff 0%, #f7f8f9 100%);
+  color: var(--ink);
 }
 .cmp-hero::before {
   content: "";
@@ -12,17 +13,10 @@
   width: 680px; height: 680px;
   right: -180px; top: -260px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(226,35,26,.22), transparent 66%);
+  background: radial-gradient(circle, rgba(226,35,26,.06), transparent 66%);
   pointer-events: none;
 }
-.cmp-hero::after {
-  content: "";
-  position: absolute; inset: 0;
-  background-image: linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
-  background-size: 64px 64px;
-  mask-image: linear-gradient(to bottom, rgba(0,0,0,.7), transparent 86%);
-  pointer-events: none;
-}
+.cmp-hero::after { display: none; }
 .cmp-hero-grid {
   position: relative; z-index: 1;
   display: grid;
@@ -30,7 +24,7 @@
   gap: 52px;
   align-items: center;
 }
-.cmp-hero .eyebrow { color: #ffb4ae; }
+.cmp-hero .eyebrow { color: var(--accent); }
 .cmp-hero h1 {
   margin-top: 17px;
   font-size: clamp(40px, 5vw, 68px);
@@ -38,49 +32,50 @@
   letter-spacing: -.065em;
   font-weight: 800;
 }
-.cmp-hero h1 em { font-style: normal; color: #ffb4ae; }
+.cmp-hero h1 em { font-style: normal; color: var(--accent); }
 .cmp-hero p {
   max-width: 600px;
   margin-top: 19px;
-  color: rgba(255,253,248,.7);
+  color: var(--muted);
   font-size: 14px;
   line-height: 1.8;
 }
 .cmp-badges { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 22px; }
 .cmp-badges span {
   padding: 6px 9px;
-  border: 1px solid rgba(255,255,255,.18);
+  border: 1px solid var(--line);
   border-radius: 999px;
-  color: rgba(255,253,248,.76);
+  background: #fff;
+  color: var(--muted);
   font-size: 10px;
   font-weight: 650;
 }
 .cmp-hero-card {
   padding: 24px;
-  border: 1px solid rgba(255,255,255,.16);
+  border: 1px solid var(--line);
   border-radius: 18px;
-  background: rgba(255,253,248,.06);
-  backdrop-filter: blur(10px);
+  background: var(--card);
+  box-shadow: 0 24px 55px -45px rgba(17,24,39,.35);
 }
 .cmp-hero-card-kicker {
   font-family: var(--num);
   font-size: 9px;
   letter-spacing: .17em;
-  color: #ffb4ae;
+  color: var(--accent);
 }
 .cmp-hero-card ol { display: grid; gap: 14px; margin: 18px 0 0; padding: 0; list-style: none; }
 .cmp-hero-card li { display: grid; grid-template-columns: 34px 1fr; gap: 12px; align-items: start; }
 .cmp-hero-card li b {
   display: grid; place-items: center;
   width: 30px; height: 30px;
-  border: 1px solid rgba(255,255,255,.22);
+  border: 1px solid rgba(226,35,26,.28);
   border-radius: 50%;
-  color: #ffb4ae;
+  color: var(--accent);
   font-family: var(--num);
   font-size: 10px;
 }
-.cmp-hero-card li span { padding-top: 4px; color: rgba(255,253,248,.8); font-size: 12px; line-height: 1.55; }
-.cmp-hero-card small { display: block; margin-top: 18px; padding-top: 15px; border-top: 1px solid rgba(255,255,255,.12); color: rgba(255,253,248,.45); font-size: 10px; }
+.cmp-hero-card li span { padding-top: 4px; color: var(--ink-2); font-size: 12px; line-height: 1.55; }
+.cmp-hero-card small { display: block; margin-top: 18px; padding-top: 15px; border-top: 1px solid var(--line); color: var(--muted-2); font-size: 10px; }
 
 .cmp-section { padding: 34px 0 92px; }
 .cmp-controls {

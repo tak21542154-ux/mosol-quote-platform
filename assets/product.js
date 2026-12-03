@@ -29,6 +29,49 @@
     };
   }
 
+  const GALLERY = {
+    appliance: [
+      { image: 'assets/img/hotel-room.jpg', label: 'ROOM', title: '객실 적용', caption: '객실 동선과 인테리어 톤에 맞춰 배치합니다.' },
+      { image: 'assets/img/lobby.jpg', label: 'PUBLIC', title: '공용 공간', caption: '라운지·공용시설까지 같은 기준으로 맞춥니다.' },
+      { image: 'assets/img/room-10.jpg', label: 'DETAIL', title: '제품 디테일', caption: '모델·색상·설치 조건은 상담에서 확정합니다.' }
+    ],
+    bedding: [
+      { image: 'assets/img/linen-bed.jpg', label: 'BED', title: '객실 적용', caption: '침대 규격과 객실 등급에 맞춰 세팅합니다.' },
+      { image: 'assets/img/towel.jpg', label: 'TOWEL', title: '욕실 구성', caption: '배스·핸드·페이스 타월을 함께 구성합니다.' },
+      { image: 'assets/img/hotel-room.jpg', label: 'ROOM', title: '객실 톤', caption: '객실 인테리어와 어울리는 색상으로 제안합니다.' }
+    ],
+    mattress: [
+      { image: 'assets/img/mattress.jpg', label: 'MATTRESS', title: '제품 디테일', caption: '등급별 스프링·쿠션감을 비교합니다.' },
+      { image: 'assets/img/room-suite.jpg', label: 'SUITE', title: '스위트 적용', caption: '객실 등급에 따라 라인업을 나눕니다.' },
+      { image: 'assets/img/hotel-room.jpg', label: 'ROOM', title: '객실 적용', caption: '침대 프레임·객실 규격을 함께 확인합니다.' }
+    ],
+    telecom: [
+      { image: 'assets/img/router.jpg', label: 'NETWORK', title: '회선 장비', caption: '객실 수에 맞춰 회선과 AP를 설계합니다.' },
+      { image: 'assets/img/hotel-room.jpg', label: 'ROOM', title: '객실 Wi-Fi', caption: '객실·프런트·공용 구역을 함께 점검합니다.' },
+      { image: 'assets/img/lobby.jpg', label: 'PUBLIC', title: '공용 구역', caption: '로비·라운지의 Wi-Fi 음영을 확인합니다.' }
+    ],
+    insurance: [
+      { image: 'assets/img/lobby.jpg', label: 'RISK', title: '시설 리스크', caption: '건물·시설·집기 리스크를 점검합니다.' },
+      { image: 'assets/img/hotel-room.jpg', label: 'ROOM', title: '객실 리스크', caption: '투숙객 배상·시설 손해를 함께 봅니다.' },
+      { image: 'assets/img/room-suite.jpg', label: 'CONSULT', title: '보장 상담', caption: '보험사별 보장·면책 조건을 비교합니다.' }
+    ],
+    operating: [
+      { image: 'assets/img/towel.jpg', label: 'LINEN', title: '린넨 운영', caption: '수거·세탁·재고관리 주기를 설계합니다.' },
+      { image: 'assets/img/hotel-room.jpg', label: 'ROOM', title: '객실 운영', caption: '객실 교체·보수 요청을 한 창구로 모읍니다.' },
+      { image: 'assets/img/lobby.jpg', label: 'PUBLIC', title: '공용 운영', caption: '공용 공간 운영까지 범위를 확장합니다.' }
+    ],
+    amenity: [
+      { image: 'assets/img/towel.jpg', label: 'AMENITY', title: '객실 어메니티', caption: '객실 등급에 맞춰 구성을 제안합니다.' },
+      { image: 'assets/img/hotel-room.jpg', label: 'ROOM', title: '객실 적용', caption: '객실 동선과 소모품 위치를 확인합니다.' },
+      { image: 'assets/img/linen-bed.jpg', label: 'PACKAGE', title: '패키지 디자인', caption: '숙소 로고·패키지 디자인을 적용할 수 있습니다.' }
+    ],
+    fb: [
+      { image: 'assets/img/lobby.jpg', label: 'LOUNGE', title: '라운지 운영', caption: '로비·라운지 동선에 맞춰 메뉴를 구성합니다.' },
+      { image: 'assets/img/hotel-room.jpg', label: 'BREAKFAST', title: '조식 운영', caption: '객실 수·투숙률에 맞춰 운영 방식을 정합니다.' },
+      { image: 'assets/img/room-suite.jpg', label: 'SERVICE', title: '서비스 설계', caption: '인력·원가·메뉴를 함께 설계합니다.' }
+    ]
+  };
+
   function media(p) {
     if (!p.image) {
       return '<div class="pd-image is-service">' +
@@ -88,6 +131,32 @@
     if (quoteLink) quoteLink.href = 'quote.html?product=' + encodeURIComponent(product.id);
     const stickyLink = $('#pdStickyLink');
     if (stickyLink) stickyLink.href = 'quote.html?product=' + encodeURIComponent(product.id);
+  }
+
+  function galleryFor(p) {
+    const base = GALLERY[p.cat] || GALLERY.appliance;
+    const items = base.map(function (item) { return Object.assign({}, item); });
+    if (p.image && !items.some(function (item) { return item.image === p.image; })) {
+      items[2] = {
+        image: p.image,
+        label: 'PRODUCT',
+        title: '제품 디테일',
+        caption: '모델·색상·설치 조건은 상담에서 확정합니다.',
+        contain: !p.photo
+      };
+    }
+    return items;
+  }
+
+  function renderGallery() {
+    const box = $('#pdGallery');
+    if (!box) return;
+    box.innerHTML = galleryFor(product).map(function (item) {
+      return '<article class="pd-detail-card' + (item.contain ? ' is-contain' : '') + '">' +
+        '<img src="' + esc(item.image) + '" alt="' + esc(item.title) + '" loading="lazy">' +
+        '<div class="pd-detail-copy"><span>' + esc(item.label) + '</span><b>' + esc(item.title) + '</b><p>' + esc(item.caption) + '</p></div>' +
+      '</article>';
+    }).join('');
   }
 
   function renderHighlights() {
@@ -227,11 +296,22 @@
     spec = specFor(product);
     renderHero();
     renderHighlights();
+    renderGallery();
     renderSpecs();
     renderQuotes();
     renderTerms();
     renderFaq();
     renderRelated();
+  }
+
+  function bindSticky() {
+    const sticky = $('#pdSticky');
+    if (!sticky) return;
+    const toggle = function () {
+      sticky.classList.toggle('is-visible', window.scrollY > 560);
+    };
+    window.addEventListener('scroll', toggle, { passive: true });
+    toggle();
   }
 
   function bind() {
@@ -254,5 +334,6 @@
   }
 
   bind();
+  bindSticky();
   render();
 })();

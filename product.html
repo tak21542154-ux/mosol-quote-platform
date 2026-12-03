@@ -7,7 +7,8 @@
   <meta name="description" content="숙박업 객실·공용시설 상품의 스펙과 렌탈 조건, 최저가 견적을 한 화면에서 확인합니다.">
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="stylesheet" href="assets/platform.css?v=20261204b">
-  <link rel="stylesheet" href="assets/product.css?v=20261204c">
+  <link rel="stylesheet" href="assets/product.css?v=20261204e">
+  <link rel="stylesheet" href="assets/quick-banner.css?v=20261204a">
 </head>
 <body>
   <a class="skip" href="#main">본문으로</a>
@@ -105,6 +106,19 @@
       </div>
     </section>
 
+    <section class="pd-section pd-detail-section">
+      <div class="wrap">
+        <div class="pd-section-head">
+          <div>
+            <span class="eyebrow">DETAIL VIEW</span>
+            <h2>객실에 놓였을 때<br>이렇게 보입니다.</h2>
+          </div>
+          <p>제품 단독 이미지가 아니라 객실·공용 공간에 적용했을 때의 모습을 함께 확인하세요. 실제 설치 위치와 모델은 상담에서 확정합니다.</p>
+        </div>
+        <div class="pd-detail-gallery" id="pdGallery"></div>
+      </div>
+    </section>
+
     <section class="pd-section">
       <div class="wrap pd-spec-layout">
         <div class="pd-spec-intro">
@@ -195,6 +209,17 @@
     </div>
   </footer>
 
+  <aside class="quick-banner" data-quick-banner aria-label="숙박업 상담 배너">
+    <button class="quick-banner-close" type="button" data-banner-close aria-label="배너 닫기">×</button>
+    <div class="quick-banner-head">숙박업 상담</div>
+    <a class="quick-banner-link is-kakao" href="tel:025543981">전화 상담 3초 연결</a>
+    <a class="quick-banner-link is-dark" href="tel:025543981">실시간 전화상담</a>
+    <a class="quick-banner-link" href="index.html#contact">맞춤 상담 신청</a>
+    <a class="quick-banner-main" href="compare.html">최저가 자동 비교</a>
+    <div class="quick-banner-visual"><img src="assets/img/stay-king-banner.png" alt="숙박왕 견대표"></div>
+    <div class="quick-banner-foot"><span>24시간 상담</span><b>02-554-3981</b></div>
+  </aside>
+
   <div class="pd-sticky" id="pdSticky">
     <div><span>최저가</span><b id="pdStickyPrice">-</b></div>
     <a class="btn btn-lime" id="pdStickyLink" href="quote.html">견적 설계 <svg class="ico" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
@@ -206,6 +231,7 @@
   <script src="assets/product-specs.js?v=20261204b"></script>
   <script src="assets/rental-data.js?v=20261204b"></script>
   <script src="assets/quote-engine.js?v=20261204b"></script>
-  <script src="assets/product.js?v=20261204b"></script>
+  <script src="assets/product.js?v=20261204d"></script>
+  <script src="assets/quick-banner.js?v=20261204a"></script>
 </body>
 </html>
