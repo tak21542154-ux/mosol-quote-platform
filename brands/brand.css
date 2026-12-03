@@ -52,3 +52,7 @@
   .brand-card-grid, .brand-service-list { grid-template-columns: 1fr; }
   .brand-hero h1 { font-size: clamp(34px, 9vw, 50px); }
 }
+
+/* orphan control for brand home pages */
+.brand-hero h1, .brand-section-head h2, .brand-info-card h3, .brand-service b { text-wrap: balance; }
+.brand-hero p, .brand-section-head p, .brand-info-card p, .brand-service p, .brand-hero-card small { text-wrap: balance; }
