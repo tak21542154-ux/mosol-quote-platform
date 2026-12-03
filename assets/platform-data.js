@@ -7,6 +7,8 @@
     { id: 'bedding', label: '침구·린넨' },
     { id: 'mattress', label: '매트리스' },
     { id: 'appliance', label: '가전' },
+    { id: 'cleaning', label: '청소' },
+    { id: 'laundry', label: '세탁' },
     { id: 'telecom', label: '통신·인터넷' },
     { id: 'insurance', label: '보험' },
     { id: 'operating', label: '운영 서비스' },
@@ -170,11 +172,32 @@
       note: '제휴 보험사 비교'
     },
     {
-      id: 'laundry-ops', cat: 'operating', catLabel: '운영 서비스', name: '세탁·재고관리 구독',
+      id: 'cleaning-room', cat: 'cleaning', catLabel: '청소', name: '객실 청소·소독',
+      desc: '퇴실 객실의 청소·소독·비품 보충을 정기 또는 건별로 운영합니다.',
+      price: null, priceLabel: '상담 견적', mode: '정기·건별',
+      image: null, icon: 'spark', badge: '하우스키핑',
+      note: '객실 수·운영 주기 상담'
+    },
+    {
+      id: 'cleaning-common', cat: 'cleaning', catLabel: '청소', name: '공용부 청소',
+      desc: '로비·복도·계단·공용 화장실의 정기 청소를 운영합니다.',
+      price: null, priceLabel: '상담 견적', mode: '정기 계약',
+      image: null, icon: 'building', badge: '공용부',
+      note: '면적·동선 확인 후 견적'
+    },
+    {
+      id: 'laundry-ops', cat: 'laundry', catLabel: '세탁', name: '린넨 세탁·재고관리',
       desc: '린넨 수거·세탁·재고 알림을 월 단위로 운영합니다.',
       price: 8900, priceLabel: '월 8,900원~', mode: '구독',
-      image: 'assets/img/towel.jpg', photo: true, badge: '운영',
+      image: 'assets/img/towel.jpg', photo: true, badge: '세탁',
       note: '객실 수·회수 주기 기준'
+    },
+    {
+      id: 'laundry-room', cat: 'laundry', catLabel: '세탁', name: '공용 세탁실 운영',
+      desc: '세탁기·건조기 설치와 수거·세탁 동선을 함께 설계합니다.',
+      price: null, priceLabel: '상담 견적', mode: '설치·운영',
+      image: 'assets/img/washer-lg.jpg', photo: false, badge: '공용',
+      note: '공용 1곳 기준 · 설치 환경 상담'
     },
     {
       id: 'install-ops', cat: 'operating', catLabel: '운영 서비스', name: '설치·유지보수',
