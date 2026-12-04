@@ -1053,12 +1053,15 @@ document.dispatchEvent(new CustomEvent('cabinet:cms-event', { detail: event }));
     window.scrollTo(0, 0);
     html.style.scrollBehavior = prev;
   }
-  function scrollToCatalog() {
-    const el = $('#catalog');
+  function scrollToSection(selector) {
+    const el = document.querySelector(selector);
     if (!el) return;
     const header = $('.cab-header');
     const offset = (header ? header.getBoundingClientRect().height : 120) + 1;
     window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - offset, behavior: 'smooth' });
+  }
+  function scrollToCatalog() {
+    scrollToSection('#catalog');
   }
   function updateViewUI() {
     const auto = state.view === 'auto';
@@ -1528,11 +1531,19 @@ document.dispatchEvent(new CustomEvent('cabinet:cms-event', { detail: event }));
     });
 
     const installHash = () => {
-      if (location.hash === '#auto') setView('auto', { keepScroll: true });
-      else if (location.hash === '#catalog') {
-        setTimeout(scrollToCatalog, 40);
+      if (location.hash === '#auto') setView('auto');
+      else if (location.hash === '#catalog' || location.hash === '#bundles') {
+        setTimeout(() => scrollToSection(location.hash), 40);
       }
     };
+    window.addEventListener('hashchange', () => {
+      const hash = location.hash;
+      if (hash === '#auto') setView('auto');
+      else if (hash === '#catalog' || hash === '#bundles') {
+        if (state.view !== 'shop') { state.view = 'shop'; save(); updateViewUI(); }
+        setTimeout(() => scrollToSection(hash), 60);
+      } else if (hash === '' || hash === '#shop') setView('shop');
+    });
     installHash();
   }
 
@@ -1616,5 +1627,4 @@ document.dispatchEvent(new CustomEvent('cabinet:cms-event', { detail: event }));
   initState();
   renderAll();
   bind();
-  if (location.hash === '#auto') setView('auto', { keepScroll: true });
 })();
