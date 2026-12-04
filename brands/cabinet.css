@@ -47,8 +47,8 @@ html { scroll-padding-top: 128px; }
 .cab-search select { width: 92px; padding: 0 10px; border: 0; border-right: 1px solid var(--cab-line); background: #fff; color: var(--cab-ink-2); font-size: 11px; font-weight: 650; outline: 0; }
 .cab-search input { flex: 1; min-width: 0; padding: 0 13px; border: 0; background: transparent; color: var(--cab-ink); font-size: 12px; outline: 0; }
 .cab-search input::placeholder { color: #a2aab5; }
-.cab-search button { display: grid; place-items: center; width: 52px; border: 0; background: var(--cab-ink); color: #fff; }
-.cab-search button:hover { background: var(--cab-red); }
+.cab-search button { display: grid; place-items: center; width: 52px; border: 0; background: var(--cab-red); color: #fff; }
+.cab-search button:hover { background: var(--cab-red-dark); }
 .cab-search button .ci { width: 19px; height: 19px; }
 
 .cab-header-actions { display: flex; align-items: center; gap: 8px; flex: 0 0 auto; }
@@ -62,8 +62,8 @@ html { scroll-padding-top: 128px; }
 .cab-auto-mobile { display: none; align-items: center; justify-content: center; min-height: 38px; padding: 0 10px; border: 1px solid var(--cab-line); border-radius: 999px; background: #fff; color: var(--cab-ink); font-family: var(--num); font-size: 9px; font-weight: 700; letter-spacing: .08em; }
 .cab-auto-mobile.is-active { border-color: var(--cab-red); background: var(--cab-red-soft); color: var(--cab-red); }
 .cab-cart-count { position: absolute; top: -3px; right: -3px; display: grid; place-items: center; min-width: 18px; height: 18px; padding: 0 4px; border-radius: 999px; background: var(--cab-red); color: #fff; font-family: var(--num); font-size: 9px; font-weight: 700; line-height: 1; }
-.cab-consult-link { display: inline-flex; align-items: center; min-height: 38px; padding: 0 14px; border-radius: 5px; background: var(--cab-ink); color: #fff; font-size: 11px; font-weight: 750; }
-.cab-consult-link:hover { background: var(--cab-red); }
+.cab-consult-link { display: inline-flex; align-items: center; min-height: 38px; padding: 0 14px; border-radius: 5px; background: var(--cab-red); color: #fff; font-size: 11px; font-weight: 750; }
+.cab-consult-link:hover { background: var(--cab-red-dark); }
 .cab-menu-btn { display: none; width: 42px; height: 42px; border: 1px solid var(--cab-line); border-radius: 5px; background: #fff; align-items: center; justify-content: center; }
 .cab-menu-btn .ci { width: 21px; height: 21px; }
 
@@ -299,7 +299,8 @@ html { scroll-padding-top: 128px; }
 .cab-bundle-body ul { display: grid; gap: 5px; margin-top: 13px; }
 .cab-bundle-body li { display: flex; align-items: center; gap: 6px; font-size: 10px; color: var(--cab-ink-2); }
 .cab-bundle-body li::before { content: ""; width: 4px; height: 4px; border-radius: 50%; background: var(--cab-red); }
-.cab-bundle-body .cab-text-link { margin-top: auto; padding-top: 16px; align-self: flex-start; }
+.cab-bundle-body .cab-text-link { margin-top: auto; padding-top: 16px; align-self: flex-start; color: var(--cab-red); }
+.cab-bundle-body .cab-text-link:hover { color: var(--cab-red-dark); }
 
 /* ── trust / notice ─────────────────────────────────────────────── */
 .cab-trust-section { background: #fff; border-top: 1px solid var(--cab-line); }

@@ -634,7 +634,7 @@
     el.innerHTML = D.bundles.map(b => `<article class="cab-bundle-card">
       <div class="cab-bundle-media">
         <img src="../${esc(b.image)}" alt="${esc(b.name)}" loading="lazy">
-        <span class="cab-badge is-dark cab-bundle-label">${esc(b.label)}</span>
+        <span class="cab-badge cab-bundle-label">${esc(b.label)}</span>
       </div>
       <div class="cab-bundle-body">
         <span class="cab-bundle-meta">${esc(b.rooms)} · 맞춤 구성</span>
