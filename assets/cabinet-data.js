@@ -251,19 +251,19 @@
       id: 'hotel', label: 'HOTEL', name: '호텔 · 리조트', rooms: '40실 이상',
       copy: '등급별 린넨과 어메니티를 객실 타입에 맞춰 세팅합니다.',
       items: ['300수 린넨 세트', '배스·페이스 타월', '5종 어메니티 키트'],
-      image: 'assets/img/hotel-room.jpg', cat: 'linen'
+      image: 'assets/img/bundle-hotel.jpg', cat: 'linen'
     },
     {
       id: 'motel', label: 'MOTEL', name: '모텔 · 비즈니스', rooms: '20–40실',
       copy: '회전이 빠른 객실에 맞춘 실속형 타월과 소모품 구성입니다.',
       items: ['실속형 타월 3종', '생수·커피 세팅', '객실 소모품 자동발주'],
-      image: 'assets/img/room-8.jpg', cat: 'towel'
+      image: 'assets/img/bundle-motel.jpg', cat: 'towel'
     },
     {
       id: 'guest', label: 'GUEST HOUSE', name: '게스트하우스 · 펜션', rooms: '10–20실',
       copy: '소량 발주와 샘플 테스트로 시작하는 운영형 구성입니다.',
       items: ['소량 혼합 포장', '어메니티 샘플', '셀프 체크인 비품'],
-      image: 'assets/img/room-5.jpg', cat: 'amenity'
+      image: 'assets/img/bundle-guesthouse.jpg', cat: 'amenity'
     }
   ];
 
