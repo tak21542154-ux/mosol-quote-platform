@@ -634,10 +634,10 @@
     el.innerHTML = D.bundles.map(b => `<article class="cab-bundle-card">
       <div class="cab-bundle-media">
         <img src="../${esc(b.image)}" alt="${esc(b.name)}" loading="lazy">
-        <span class="cab-bundle-label">${esc(b.label)}</span>
-        <span class="cab-bundle-rooms">${esc(b.rooms)}</span>
+        <span class="cab-badge is-dark cab-bundle-label">${esc(b.label)}</span>
       </div>
       <div class="cab-bundle-body">
+        <span class="cab-bundle-meta">${esc(b.rooms)} · 맞춤 구성</span>
         <h3>${esc(b.name)}</h3>
         <p>${esc(b.copy)}</p>
         <ul>${b.items.map(i => '<li>' + esc(i) + '</li>').join('')}</ul>
