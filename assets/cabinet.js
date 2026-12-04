@@ -196,7 +196,7 @@
   }
 
   function productMedia(p) {
-    if (p.photo) return `<img src="../${esc(p.photo)}" alt="${esc(p.name)}" loading="lazy">`;
+    if (p.photo) return `<img src="../${esc(p.photo)}" alt="${esc(p.name)}" loading="lazy"${p.pos ? ` style="object-position:${esc(p.pos)}"` : ''}>`;
     return art(p.art || p.id);
   }
 

@@ -15,49 +15,49 @@
     {
       id: 'bath-towel', cat: 'towel', name: '호텔 배스타월 200g',
       spec: '70 × 140cm · 40수 · 200g', unit: '장', price: 3900, oldPrice: 4900, pack: 24,
-      badge: '판매 1위', photo: 'assets/img/towel.jpg', auto: true,
+      badge: '판매 1위', photo: 'assets/img/towel.jpg', pos: 'center 45%', auto: true,
       rating: 4.9, reviews: 312, sold: '이번 주 1,240장',
       desc: '세탁 100회 이상을 견디는 호텔 전용 40수 코마사 타월입니다. 객실 등급에 맞춰 배스·페이스·핸드를 같은 색상으로 납품합니다.'
     },
     {
       id: 'face-towel', cat: 'towel', name: '페이스타월 160g',
       spec: '40 × 80cm · 30수 · 160g', unit: '장', price: 1400, oldPrice: 1800, pack: 50,
-      badge: '베스트', photo: 'assets/img/towel.jpg', auto: true,
+      badge: '베스트', photo: 'assets/img/towel-face.jpg', auto: true,
       rating: 4.8, reviews: 208, sold: '이번 주 2,800장',
       desc: '객실 기본 세팅에 가장 많이 쓰이는 페이스 타월입니다. 무형광 원단과 이중 봉제로 보풀과 올 풀림을 줄였습니다.'
     },
     {
       id: 'hand-towel', cat: 'towel', name: '핸드타월 120g',
       spec: '30 × 60cm · 30수 · 120g', unit: '장', price: 1100, oldPrice: 1400, pack: 50,
-      photo: 'assets/img/towel.jpg', auto: true,
+      photo: 'assets/img/towel-hand.jpg', auto: true,
       rating: 4.7, reviews: 96, sold: '이번 주 940장',
       desc: '욕실 핸드타월과 공용 화장실 타월로 함께 쓰는 실속형입니다. 호텔·모텔·게스트하우스 공통 규격입니다.'
     },
     {
       id: 'linen-set', cat: 'linen', name: '호텔식 린넨 세트',
       spec: '시트 + 베개커버 2 + 이불커버', unit: '세트', price: 38000, oldPrice: 46000, pack: 10,
-      badge: '리오더 1위', photo: 'assets/img/linen-bed.jpg', auto: true,
+      badge: '리오더 1위', photo: 'assets/img/linen-bed.jpg', pos: 'center 40%', auto: true,
       rating: 4.9, reviews: 174, sold: '이번 주 320세트',
       desc: '300수 면 100% 호텔식 린넨 세트입니다. 침대 규격과 객실 등급을 확인해 사이즈별로 공급합니다. 첫 발주 시 샘플을 함께 보냅니다.'
     },
     {
       id: 'duvet-cover', cat: 'linen', name: '구스 이불커버',
       spec: 'SS / Q / K · 300수 · 사각지퍼', unit: '장', price: 46000, pack: 5,
-      photo: 'assets/img/linen-bed.jpg', auto: false,
+      photo: 'assets/img/duvet-cover.jpg', auto: false,
       rating: 4.8, reviews: 62, sold: '이번 주 140장',
       desc: '구스 이불에 맞춘 300수 이불커버입니다. 사각지퍼와 4면 고정끈으로 객실 정리 시간을 줄입니다.'
     },
     {
       id: 'mattress-pad', cat: 'linen', name: '방수 매트리스 패드',
       spec: 'SS / Q / K · 사각 밴드', unit: '장', price: 19800, oldPrice: 24900, pack: 10,
-      badge: '위생 필수', photo: 'assets/img/mattress.jpg', auto: false,
+      badge: '위생 필수', photo: 'assets/img/mattress-pad.jpg', auto: false,
       rating: 4.8, reviews: 118, sold: '이번 주 260장',
       desc: '매트리스 오염을 막는 3중 방수 패드입니다. 세탁 후에도 방수층이 유지되며, 객실 회전이 많은 숙소에 적합합니다.'
     },
     {
       id: 'pillow', cat: 'linen', name: '호텔 베개 + 커버',
       spec: '50 × 70cm · 마이크로화이버', unit: '세트', price: 12000, pack: 10,
-      photo: 'assets/img/mattress.jpg', auto: false,
+      photo: 'assets/img/pillow.jpg', auto: false,
       rating: 4.7, reviews: 88, sold: '이번 주 180세트',
       desc: '복원력이 좋은 마이크로화이버 충전재와 순면 커버 세트입니다. 객실 등급별로 높이를 다르게 구성할 수 있습니다.'
     },
