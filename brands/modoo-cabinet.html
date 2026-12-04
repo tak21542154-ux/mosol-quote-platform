@@ -3,181 +3,694 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>모두의 캐비닛 | HS OPERATION</title>
-  <meta name="description" content="객실·공용시설의 비품, 재고, 계약 정보를 한곳에서 관리하는 숙박 운영 캐비닛입니다. 흩어진 운영 데이터를 찾기 쉽게 정리합니다.">
+  <title>모두의 캐비닛 | 숙박 비품 B2B 스토어 · CMS 자동발주</title>
+  <meta name="description" content="린넨·타월·어메니티부터 청소 소모품까지. 객실 판매와 체크인에 맞춰 재고를 차감하고 안전재고 이하 품목을 자동발주하는 숙박업 B2B 스토어, 모두의 캐비닛.">
   <link rel="icon" type="image/png" href="../assets/favicon.png">
   <link rel="stylesheet" href="../assets/platform.css?v=20261204j">
-  <link rel="stylesheet" href="brand.css?v=20261204d">
-<link rel="stylesheet" href="../assets/quick-banner.css?v=20261204a">
-</head>
-<body style="--brand: #e2231a">
+  <link rel="stylesheet" href="cabinet.css?v=20261204b">
+  </head>
+<body class="cabinet-page" style="--brand: #e2231a">
   <a class="skip" href="#main">본문으로</a>
 
-  <div class="utility">
-    <div class="wrap utility-inner">
-      <span><strong>HS OPERATION GROUP</strong> · 브랜드 홈</span>
-      <div class="utility-links">
+  <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" style="position:absolute;width:0;height:0;overflow:hidden">
+    <symbol id="ci-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4"/></symbol>
+    <symbol id="ci-cart" viewBox="0 0 24 24"><path d="M3 4h2.2l2.2 11.2h10.9L21 7H6"/><circle cx="9.5" cy="19.5" r="1.2"/><circle cx="17.5" cy="19.5" r="1.2"/></symbol>
+    <symbol id="ci-box" viewBox="0 0 24 24"><path d="m12 3 8 4.2v9.6L12 21l-8-4.2V7.2L12 3Z"/><path d="m4.3 7.3 7.7 4 7.7-4M12 11.3V21"/></symbol>
+    <symbol id="ci-truck" viewBox="0 0 24 24"><path d="M3 6.5h10.5v10H3zM13.5 10H18l3 3v3.5h-7.5"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></symbol>
+    <symbol id="ci-refresh" viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.3 6.1"/><path d="M20 5v6h-6"/></symbol>
+    <symbol id="ci-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.6-3 8.1-7 10-4-1.9-7-5.4-7-10V6l7-3Z"/><path d="m9 11.5 2 2 4-4"/></symbol>
+    <symbol id="ci-spark" viewBox="0 0 24 24"><path d="M12 3.5c.6 4.6 3.4 7.4 8 8-4.6.6-7.4 3.4-8 8-.6-4.6-3.4-7.4-8-8 4.6-.6 7.4-3.4 8-8Z"/></symbol>
+    <symbol id="ci-bell" viewBox="0 0 24 24"><path d="M6 9a6 6 0 0 1 12 0c0 5 2 6 2 6H4s2-1 2-6Z"/><path d="M10 19a2 2 0 0 0 4 0"/></symbol>
+    <symbol id="ci-building" viewBox="0 0 24 24"><path d="M4 21V4h11v17M15 9h5v12M8 8h3M8 12h3M8 16h3M2 21h20"/></symbol>
+    <symbol id="ci-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+    <symbol id="ci-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></symbol>
+    <symbol id="ci-more" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></symbol>
+  </svg>
+
+  <div class="cab-utility">
+    <div class="wrap cab-utility-inner">
+      <span><b>B2B 숙박 비품 스토어</b> · 체크인 연동 자동발주</span>
+      <nav aria-label="상단 메뉴">
+        <a href="#auto" data-view="auto">자동발주 센터</a>
+        <a href="#auto" data-view="auto">발주 조회</a>
+        <a href="group.html">HS GROUP</a>
         <a href="../index.html">모두의 솔루션</a>
-        <a href="../index.html#contact">상담·파트너</a>
-      </div>
+      </nav>
     </div>
   </div>
 
-  <header class="p-header">
-    <div class="wrap header-main">
-      <a class="p-brand" href="modoo-cabinet.html" aria-label="모두의 캐비닛 홈">
+  <header class="cab-header" data-cab-header>
+    <div class="wrap cab-header-main">
+      <a class="cab-brand" href="modoo-cabinet.html" aria-label="모두의 캐비닛 홈">
         <img src="../assets/img/hs-operation-logo.png" alt="HS OPERATION">
-        <span class="p-brand-divider" aria-hidden="true"></span>
-        <span class="p-brand-name">모두의 캐비닛<small>MODU CABINET</small></span>
+        <span class="cab-brand-divider" aria-hidden="true"></span>
+        <span class="cab-brand-name">모두의 캐비닛<small>HOTEL SUPPLY STORE</small></span>
       </a>
-      <div class="affiliate-strip" aria-label="계열사 바로가기">
-        <a class="affiliate" href="group.html"><b>GROUP</b><small>HS OPERATION</small></a>
-        <a class="affiliate" href="../index.html"><b>모두의 솔루션</b><small>HOSPITALITY SUPPLY OS</small></a>
-        <a class="affiliate" href="modoo-ilbo.html"><b>모두의 일보</b><small>MODU ILBO</small></a>
-        <a class="affiliate is-current" href="modoo-cabinet.html" aria-current="page"><b>모두의 캐비닛</b><small>MODU CABINET</small></a>
-        <a class="affiliate" href="modoo-jibaein.html"><b>모두의 지배인</b><small>MODU JIBAEIN</small></a>
-        <a class="affiliate" href="modoo-sales.html"><b>모두의 세일즈</b><small>MODU SALES</small></a>
-        <a class="affiliate" href="by-kwon.html"><b>By 권</b><small>CENTRAL 7 HOTEL</small></a>
-        <a class="affiliate" href="hotel-torang.html"><b>호텔토랑</b><small>HOTEL TORANG</small></a>
-      </div>
-      <div class="header-actions">
-        <a class="btn btn-dark header-cta" href="../index.html">모두의 솔루션</a>
-        <button class="menu-toggle" type="button" data-mobile-toggle aria-label="메뉴 열기" aria-expanded="false">
-          <svg class="ico" aria-hidden="true"><use href="#i-menu"></use></svg>
+
+      <form class="cab-search" id="headerSearch" role="search">
+        <label class="sr-only" for="headerCat">카테고리</label>
+        <select id="headerCat" aria-label="검색 카테고리">
+          <option value="all">전체</option>
+          <option value="linen">린넨·침구</option>
+          <option value="towel">타월</option>
+          <option value="amenity">어메니티</option>
+          <option value="supply">청소·소모품</option>
+          <option value="equipment">객실 비품</option>
+        </select>
+        <label class="sr-only" for="headerSearchInput">상품 검색</label>
+        <input id="headerSearchInput" type="search" placeholder="배스타월, 어메니티, 린넨 세트 검색" autocomplete="off">
+        <button type="submit" aria-label="상품 검색">
+          <svg class="ci" aria-hidden="true"><use href="#ci-search"></use></svg>
+        </button>
+      </form>
+
+      <div class="cab-header-actions">
+        <button class="cab-cms-pill" type="button" data-cms-open>
+          <span class="cab-cms-dot" aria-hidden="true"></span>
+          <span id="headerCmsLabel">CMS 데모</span>
+        </button>
+        <button class="cab-auto-mobile" type="button" data-view="auto" aria-label="자동발주 센터 열기">AUTO</button>
+        <button class="cab-icon-btn" type="button" data-cart-open aria-label="장바구니 열기">
+          <svg class="ci" aria-hidden="true"><use href="#ci-cart"></use></svg>
+          <span class="cab-cart-count" id="cartCount">0</span>
+        </button>
+        <a class="cab-consult-link" href="../index.html#contact">B2B 상담</a>
+        <button class="cab-menu-btn" type="button" data-cab-menu aria-label="메뉴 열기" aria-expanded="false">
+          <svg class="ci" aria-hidden="true"><use href="#i-menu"></use></svg>
         </button>
       </div>
     </div>
-    <div class="header-subnav">
-      <div class="wrap header-subnav-inner">
-        <nav class="p-nav" aria-label="주요 메뉴">
-          <a href="modoo-cabinet.html" aria-current="page">홈</a>
-          <a href="#about">브랜드 소개</a>
-          <a href="#services">주요 서비스</a>
-          <a href="../index.html#contact">공식 홈 ↗</a>
-        </nav>
+
+    <div class="cab-nav-wrap">
+      <div class="wrap cab-nav" aria-label="상품 카테고리">
+        <button type="button" data-view="shop" data-cat="all" class="is-active">전체상품</button>
+        <button type="button" data-cat="linen">린넨·침구</button>
+        <button type="button" data-cat="towel">타월</button>
+        <button type="button" data-cat="amenity">어메니티</button>
+        <button type="button" data-cat="supply">청소·소모품</button>
+        <button type="button" data-cat="equipment">객실 비품</button>
+        <span class="cab-nav-gap" aria-hidden="true"></span>
+        <button type="button" class="cab-nav-auto" data-view="auto">자동발주 센터 <i aria-hidden="true"></i></button>
+        <a class="cab-nav-link" href="#bundles">업종별 추천</a>
       </div>
     </div>
   </header>
 
-  <nav class="mobile-nav" data-mobile-nav aria-label="모바일 메뉴">
-    <a href="modoo-cabinet.html">홈 <span>HOME</span></a>
-    <a href="#about">브랜드 소개 <span>ABOUT</span></a>
-    <a href="#services">주요 서비스 <span>SERVICE</span></a>
-    <a href="../index.html#contact">공식 홈 <span>EXTERNAL ↗</span></a>
-    <span class="mobile-nav-label">계열사</span>
-    <a href="group.html">GROUP <span>COMPANY</span></a>
-    <a href="../index.html">모두의 솔루션 <span>HOME</span></a>
-    <a href="modoo-ilbo.html">모두의 일보 <span>↗</span></a>
-    <a href="modoo-cabinet.html" aria-current="page">모두의 캐비닛 <span>↗</span></a>
-    <a href="modoo-jibaein.html">모두의 지배인 <span>↗</span></a>
-    <a href="modoo-sales.html">모두의 세일즈 <span>↗</span></a>
-    <a href="by-kwon.html">By 권 <span>↗</span></a>
-    <a href="hotel-torang.html">호텔토랑 <span>↗</span></a>
-    <a class="btn btn-dark mobile-cta" href="../index.html">모두의 솔루션</a>
+  <nav class="cab-mobile-nav" data-cab-mobile aria-label="모바일 메뉴">
+    <p class="cab-mobile-label">SHOP</p>
+    <button type="button" data-view="shop" data-cat="all">전체상품 <span>ALL</span></button>
+    <button type="button" data-cat="linen">린넨·침구 <span>LINEN</span></button>
+    <button type="button" data-cat="towel">타월 <span>TOWEL</span></button>
+    <button type="button" data-cat="amenity">어메니티 <span>AMENITY</span></button>
+    <button type="button" data-cat="supply">청소·소모품 <span>SUPPLY</span></button>
+    <button type="button" data-cat="equipment">객실 비품 <span>EQUIPMENT</span></button>
+    <p class="cab-mobile-label">OPERATIONS</p>
+    <button type="button" data-view="auto">자동발주 센터 <span>CMS</span></button>
+    <button type="button" data-cms-open>CMS 연동 설정 <span>API</span></button>
+    <button type="button" data-cart-open>장바구니 <span id="mobileCartCount">0</span></button>
+    <a href="../index.html#contact">B2B 상담 <span>CONTACT</span></a>
   </nav>
 
   <main id="main">
-    <section class="brand-hero">
-      <div class="wrap brand-hero-grid">
-        <div>
-          <span class="eyebrow">HS OPERATION GROUP · MODU CABINET</span>
-          <h1>숙박 운영의 자산과 재고를<br><em>한곳에.</em></h1>
-          <p>객실·공용시설의 비품, 재고, 계약 정보를 한곳에서 관리하는 숙박 운영 캐비닛입니다. 흩어진 운영 데이터를 찾기 쉽게 정리합니다.</p>
-          <div class="brand-actions">
-            <a class="btn btn-lime" href="../index.html#contact">도입 상담 <svg class="ico" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
-            <a class="btn btn-outline" href="#about">브랜드 소개</a>
+    <div id="shopView">
+      <section class="cab-hero">
+        <div class="wrap cab-hero-grid">
+          <div class="cab-hero-copy">
+            <span class="cab-eyebrow">HOTEL SUPPLY STORE · CMS AUTO-REPLENISH</span>
+            <h1>체크인하면,<br><em>재고가 채워집니다.</em></h1>
+            <p>린넨·타월부터 어메니티·청소 소모품까지. 객실이 팔리고 체크인이 끝나면 CMS가 필요한 수량을 차감하고, 안전재고 아래로 내려간 품목은 <b>자동으로 발주</b>합니다.</p>
+            <div class="cab-hero-actions">
+              <a class="btn btn-lime" href="#catalog">상품 둘러보기 <svg class="ico" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+              <button class="btn btn-outline" type="button" data-view="auto">자동발주 센터</button>
+            </div>
+            <div class="cab-hero-tags">
+              <span>바로 발주</span>
+              <button type="button" data-quick-search="배스타월">배스타월</button>
+              <button type="button" data-quick-search="어메니티">어메니티</button>
+              <button type="button" data-quick-search="린넨">린넨 세트</button>
+              <button type="button" data-quick-search="생수">생수</button>
+            </div>
+            <ul class="cab-hero-points">
+              <li>CMS 연동 3분</li>
+              <li>최소 1박스 발주</li>
+              <li>오후 2시 이전 당일 출고</li>
+            </ul>
+          </div>
+
+          <div class="cab-hero-stage" aria-label="오늘의 자동발주 현황">
+            <figure class="cab-hero-photo">
+              <img src="../assets/img/hotel-room.jpg" alt="호텔 객실 운영 현장" fetchpriority="high">
+              <figcaption><b data-hero-caption>MODU HOTEL 강남 · 42 ROOMS · CMS CONNECTED</b></figcaption>
+            </figure>
+            <div class="cab-float-card is-checkin">
+              <span>오늘 체크인</span>
+              <b><strong data-hero-checkin>18</strong>실</b>
+              <small>객실 판매 <span data-hero-sold>21</span>실</small>
+            </div>
+            <div class="cab-float-card is-order">
+              <span>자동발주</span>
+              <b><strong data-hero-orders>3</strong>건</b>
+              <small>안전재고 <span data-hero-low>3</span>종</small>
+            </div>
+            <div class="cab-hero-live">
+              <span class="cab-live-dot" aria-hidden="true"></span>
+              <b>LIVE</b>
+              <p id="heroFeed">체크인 1203호 · 12종 자동 차감</p>
+            </div>
+            <span class="cab-hero-stamp" aria-hidden="true">AUTO<br>ORDER</span>
           </div>
         </div>
-        <aside class="brand-hero-card">
-          <img class="brand-hero-photo" src="../assets/img/ref/cabinet-room.webp" alt="숙박 운영 현장" loading="lazy">
-          <span class="brand-card-kicker">BRAND SNAPSHOT</span>
-          <div class="brand-stats">
-        <div class="brand-stat"><span>자산</span><b>객실·공용 비품</b></div>
-        <div class="brand-stat"><span>재고</span><b>품목·수량·교체</b></div>
-        <div class="brand-stat"><span>문서</span><b>계약·납품·이력</b></div>
+      </section>
+
+      <section class="cab-benefits" aria-label="구매 혜택">
+        <div class="wrap cab-benefit-grid">
+          <div><svg class="ci" aria-hidden="true"><use href="#ci-box"></use></svg><b>최소 1박스 발주</b><span>소규모 숙소도 부담 없이</span></div>
+          <div><svg class="ci" aria-hidden="true"><use href="#ci-truck"></use></svg><b>오후 2시 이전 당일 출고</b><span>전국 물류 · 수도권 익일</span></div>
+          <div><svg class="ci" aria-hidden="true"><use href="#ci-refresh"></use></svg><b>CMS 연동 자동발주</b><span>체크인 수량에 맞춰 자동 차감</span></div>
+          <div><svg class="ci" aria-hidden="true"><use href="#ci-shield"></use></svg><b>샘플 먼저</b><span>첫 발주 전 품질 확인</span></div>
+        </div>
+      </section>
+
+      <section class="cab-section cab-quick-section">
+        <div class="wrap">
+          <div class="cab-section-head">
+            <div><span class="cab-eyebrow">SHOP BY CATEGORY</span><h2>필요한 비품만<br>빠르게.</h2></div>
+            <p>객실 세팅에 필요한 품목을 카테고리별로 묶었습니다. 발주 단위와 최소 수량은 상품마다 표시됩니다.</p>
           </div>
-          <small>브랜드 홈 준비 중 · 도입 상담 가능 · HS OPERATION GROUP</small>
+          <div class="cab-quick-grid" id="quickCats"></div>
+        </div>
+      </section>
+
+      <section class="cab-section cab-deal-section">
+        <div class="wrap">
+          <div class="cab-section-head cab-deal-head">
+            <div>
+              <span class="cab-eyebrow">WEEKLY DEAL · 12.04–12.10</span>
+              <h2>이번 주 발주 특가.</h2>
+            </div>
+            <div class="cab-deal-side">
+              <p>재고 소진 시 조기 종료. 표시가는 VAT 포함, 1박스 기준입니다.</p>
+              <button class="cab-text-link" type="button" data-cat="all" data-scroll="catalog">전체 상품 보기 <svg class="ci" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+            </div>
+          </div>
+          <div class="cab-deal-grid" id="dealGrid"></div>
+        </div>
+      </section>
+
+      <section class="cab-auto-band">
+        <div class="wrap cab-auto-grid">
+          <div class="cab-auto-copy">
+            <span class="cab-eyebrow">CMS AUTO-REPLENISH</span>
+            <h2>객실이 팔리면,<br><em>재고가 먼저</em> 움직입니다.</h2>
+            <p>예약·체크인 데이터를 CMS에서 받아 품목별 소모량을 계산합니다. 발주 기준과 리드타임은 지점마다 다르게 설정할 수 있습니다.</p>
+            <div class="cab-flow">
+              <div><span>01</span><b>객실 판매</b><p>예약 확정 시 필요 수량을 예약 재고로 잡습니다.</p></div>
+              <div><span>02</span><b>체크인</b><p>체크인 완료 시 실제 재고를 차감합니다.</p></div>
+              <div><span>03</span><b>안전재고</b><p>가용 재고가 기준 이하인 품목을 감지합니다.</p></div>
+              <div><span>04</span><b>자동 발주</b><p>목표 재고까지 발주서를 만들고 승인합니다.</p></div>
+            </div>
+            <div class="cab-auto-actions">
+              <button class="btn btn-lime" type="button" data-view="auto">자동발주 대시보드 <svg class="ico" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+              <button class="cab-text-link is-light" type="button" data-guide-open>연동 방식 보기</button>
+            </div>
+          </div>
+          <div class="cab-auto-console">
+            <div class="cab-console-head">
+              <div><span data-console-prop>MODU HOTEL · 강남점</span><b>오늘의 자동발주</b></div>
+              <span class="cab-console-live"><i aria-hidden="true"></i> LIVE</span>
+            </div>
+            <div class="cab-console-stats">
+              <div><span>체크인</span><b data-console-checkin>18<small>실</small></b></div>
+              <div><span>자동 차감</span><b>13<small>종</small></b></div>
+              <div><span>발주 생성</span><b data-console-orders>3<small>건</small></b></div>
+            </div>
+            <div class="cab-console-list" id="autoMiniRows"></div>
+            <div class="cab-console-foot">
+              <span><i aria-hidden="true"></i> 안전재고 이하 <b data-console-low>3</b>종</span>
+              <button type="button" data-view="auto">전체 보기 <svg class="ci" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cab-section cab-catalog-section" id="catalog">
+        <div class="wrap">
+          <div class="cab-section-head cab-catalog-head">
+            <div><span class="cab-eyebrow">ALL PRODUCTS</span><h2>숙박 비품 전체보기.</h2></div>
+            <p>린넨·타월·어메니티·청소 소모품·객실 비품을 한곳에서. 자동발주 품목은 재고 상태까지 함께 표시됩니다.</p>
+          </div>
+
+          <div class="cab-toolbar">
+            <div class="cab-filter-row" id="filterRow" role="group" aria-label="카테고리 필터">
+              <button type="button" class="is-active" data-cat="all">전체</button>
+              <button type="button" data-cat="linen">린넨·침구</button>
+              <button type="button" data-cat="towel">타월</button>
+              <button type="button" data-cat="amenity">어메니티</button>
+              <button type="button" data-cat="supply">청소·소모품</button>
+              <button type="button" data-cat="equipment">객실 비품</button>
+            </div>
+            <div class="cab-toolbar-right">
+              <label class="cab-cat-search"><svg class="ci" aria-hidden="true"><use href="#ci-search"></use></svg>
+                <input id="catalogSearch" type="search" placeholder="상품명 검색" autocomplete="off" aria-label="상품명 검색">
+              </label>
+              <label class="cab-sort"><span class="sr-only">정렬</span>
+                <select id="catalogSort" aria-label="정렬">
+                  <option value="recommend">추천순</option>
+                  <option value="low">낮은 가격순</option>
+                  <option value="high">높은 가격순</option>
+                  <option value="name">이름순</option>
+                </select>
+              </label>
+            </div>
+          </div>
+          <div class="cab-catalog-meta">
+            <span>총 <b id="catalogCount">20</b>개 상품</span>
+            <span id="catalogFilterLabel">전체 카테고리</span>
+          </div>
+          <div class="cab-product-grid" id="productGrid"></div>
+          <div class="cab-empty" id="catalogEmpty" hidden>
+            <svg class="ci" aria-hidden="true"><use href="#ci-search"></use></svg>
+            <b>검색 결과가 없습니다.</b>
+            <p>다른 키워드로 검색하거나 전체 카테고리를 확인해 보세요.</p>
+            <button class="btn btn-outline btn-sm" type="button" data-reset-filter>전체 상품 보기</button>
+          </div>
+          <p class="cab-catalog-note">* 표시가는 VAT 포함 기획 예시 단가입니다. 실제 B2B 단가·배송 조건은 지점과 계약 조건에 따라 확정됩니다. 자동발주 금액도 표시 단가 기준의 데모 계산입니다.</p>
+        </div>
+      </section>
+
+      <section class="cab-section cab-bundle-section" id="bundles">
+        <div class="wrap">
+          <div class="cab-section-head">
+            <div><span class="cab-eyebrow">BY PROPERTY TYPE</span><h2>업종에 맞춰<br>묶어서 제안합니다.</h2></div>
+            <p>객실 수와 회전율에 따라 린넨·타월·어메니티 구성을 다르게 가져갑니다. 첫 상담에서 샘플과 견적을 함께 보냅니다.</p>
+          </div>
+          <div class="cab-bundle-grid" id="bundleGrid"></div>
+        </div>
+      </section>
+
+      <section class="cab-section cab-trust-section">
+        <div class="wrap cab-trust-grid">
+          <div class="cab-trust-copy">
+            <span class="cab-eyebrow">OPERATIONS, NOT JUST DELIVERY</span>
+            <h2>발주하고 끝나지 않습니다.</h2>
+            <p>모두의 캐비닛은 공급과 재고 운영을 함께 봅니다. 지점별 소모 패턴, 안전재고, 발주 리드타임을 축적해 필요한 순간에 필요한 만큼만 보냅니다.</p>
+            <dl class="cab-stats">
+              <div><dt>운영 지점</dt><dd>200<small>+</small></dd></div>
+              <div><dt>정시 출고율</dt><dd>98.2<small>%</small></dd></div>
+              <div><dt>자동관리 품목</dt><dd>13<small>종</small></dd></div>
+              <div><dt>평균 리드타임</dt><dd>2<small>일</small></dd></div>
+            </dl>
+          </div>
+          <div class="cab-notice-box">
+            <div class="cab-notice-head"><b>공지·소식</b><a href="#bundles">전체보기</a></div>
+            <ul class="cab-notice-list" id="noticeList"></ul>
+            <div class="cab-consult-box">
+              <span><b>우리 지점 재고로 견적 받기</b><small>객실 수와 현재 재고를 알려주시면 자동발주 기준까지 설계합니다.</small></span>
+              <a class="btn btn-dark btn-sm" href="../index.html#contact">상담 신청</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div id="autoView" hidden>
+      <section class="cab-auto-top">
+        <div class="wrap">
+          <div class="cab-auto-title-row">
+            <div>
+              <span class="cab-eyebrow">OPERATIONS · CMS AUTO-REPLENISH</span>
+              <h1>자동발주 센터.</h1>
+              <p>객실 판매와 체크인 이벤트가 재고·발주로 이어지는 과정을 한 화면에서 확인합니다.</p>
+            </div>
+            <div class="cab-auto-controls">
+              <label class="cab-property-select"><span>운영 지점</span>
+                <select id="propertySelect"></select>
+              </label>
+              <button class="cab-cms-chip" type="button" data-cms-open>
+                <span class="cab-cms-dot" aria-hidden="true"></span>
+                <span id="autoCmsLabel">CMS 데모 모드</span>
+                <small id="autoCmsSync">마지막 동기화 방금 전</small>
+              </button>
+              <button class="cab-ghost-btn" type="button" data-reset-demo>데모 초기화</button>
+            </div>
+          </div>
+          <div class="cab-kpi-grid" id="kpiGrid">
+            <article><span>오늘 체크인</span><b data-kpi-checkin>18<small>실</small></b><p>객실 판매 <strong data-kpi-sold>21</strong>실 · 예약 <strong data-kpi-res>3</strong>실</p></article>
+            <article><span>자동 차감 품목</span><b>13<small>종</small></b><p>체크인 1건당 평균 <strong>11.7</strong>개 품목</p></article>
+            <article><span>안전재고 알림</span><b data-kpi-low>3<small>건</small></b><p>가용 재고 기준 · 실시간</p></article>
+            <article class="is-accent"><span>자동발주</span><b data-kpi-orders>3<small>건</small></b><p>승인 대기 <strong data-kpi-pending>2</strong>건</p></article>
+          </div>
+        </div>
+      </section>
+
+      <div class="wrap cab-auto-layout">
+        <div class="cab-auto-main">
+          <section class="cab-panel">
+            <header class="cab-panel-head">
+              <div><span class="cab-panel-kicker">INVENTORY</span><h2>재고 현황</h2></div>
+              <div class="cab-panel-tools">
+                <span class="cab-panel-time"><i aria-hidden="true"></i> 방금 업데이트</span>
+                <button class="cab-ghost-btn is-sm" type="button" data-reconcile><svg class="ci" aria-hidden="true"><use href="#ci-refresh"></use></svg> 재고 점검</button>
+              </div>
+            </header>
+            <p class="cab-table-hint">← 표를 좌우로 밀어 전체 항목을 확인하세요 →</p>
+            <div class="cab-table-scroll">
+              <table class="cab-inv-table">
+                <thead>
+                  <tr><th>품목</th><th>현재고 / 예약</th><th>가용</th><th>안전재고</th><th>예상 소진</th><th>상태</th><th>발주</th></tr>
+                </thead>
+                <tbody id="inventoryBody"></tbody>
+              </table>
+            </div>
+            <p class="cab-panel-note">가용 재고 = 현재고 − 예약 확정 수량. 가용 재고가 안전재고 이하로 내려가면 발주 규칙이 실행됩니다. 모바일에서는 표를 좌우로 스크롤하세요.</p>
+          </section>
+
+          <section class="cab-panel">
+            <header class="cab-panel-head">
+              <div><span class="cab-panel-kicker">PURCHASE ORDERS</span><h2>발주 현황 <small id="orderCount">0</small></h2></div>
+              <div class="cab-panel-tools"><button class="cab-text-link" type="button" data-reconcile>전체 점검 <svg class="ci" aria-hidden="true"><use href="#i-arrow"></use></svg></button></div>
+            </header>
+            <div class="cab-order-list" id="orderList"></div>
+            <p class="cab-panel-note">데모는 발주서 생성·승인·입고까지 처리합니다. 공급사 실제 전송은 CMS/ERP 릴레이 연동에서 처리합니다.</p>
+          </section>
+
+          <section class="cab-panel cab-integration-panel">
+            <header class="cab-panel-head">
+              <div><span class="cab-panel-kicker">CMS INTEGRATION</span><h2>CMS 이벤트 계약</h2></div>
+              <div class="cab-panel-tools"><button class="cab-text-link" type="button" data-guide-open>전체 가이드 <svg class="ci" aria-hidden="true"><use href="#i-arrow"></use></svg></button></div>
+            </header>
+            <div class="cab-integration-grid">
+              <div class="cab-code-block">
+                <div class="cab-code-head"><span>checkin.completed</span><button type="button" data-copy="event-sample"><svg class="ci" aria-hidden="true"><use href="#ci-copy"></use></svg> 복사</button></div>
+                <pre id="eventSample">{}</pre>
+              </div>
+              <div class="cab-integration-copy">
+                <p><b>CMS → 캐비닛</b> 체크인 이벤트를 받으면 객실 타입별 소모 키트를 차감하고, 안전재고 이하 품목의 발주서를 생성합니다.</p>
+                <ul>
+                  <li><span>01</span>예약·체크인 이벤트를 CMS에서 수신</li>
+                  <li><span>02</span>객실 타입별 소모 키트 자동 차감</li>
+                  <li><span>03</span>안전재고·리드타임 기준 발주서 생성</li>
+                  <li><span>04</span>승인 한도 초과 시 승인 대기</li>
+                </ul>
+                <div class="cab-integration-actions">
+                  <button class="btn btn-dark btn-sm" type="button" data-webhook-open>이벤트 테스트</button>
+                  <button class="btn btn-outline btn-sm" type="button" data-guide-open>연동 가이드</button>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <aside class="cab-auto-side">
+          <section class="cab-panel cab-cms-panel">
+            <header class="cab-panel-head">
+              <div><span class="cab-panel-kicker">CONNECTION</span><h2>CMS 연결</h2></div>
+              <span class="cab-status-dot is-demo" id="cmsStatusDot" aria-hidden="true"></span>
+            </header>
+            <div class="cab-cms-summary">
+              <b id="cmsSummaryTitle">데모 모드로 실행 중</b>
+              <p id="cmsSummaryCopy">이벤트 계약과 자동발주 엔진은 동작합니다. 실제 CMS를 연결하려면 이벤트 릴레이 URL을 등록하세요.</p>
+              <dl>
+                <div><dt>지점 코드</dt><dd id="cmsPropCode">GN</dd></div>
+                <div><dt>수신 방식</dt><dd id="cmsMode">JS Bridge</dd></div>
+                <div><dt>마지막 이벤트</dt><dd id="cmsLastEvent">방금 전</dd></div>
+              </dl>
+              <button class="btn btn-dark btn-sm" type="button" data-cms-open>연동 설정</button>
+            </div>
+            <div class="cab-simulator">
+              <div class="cab-sim-head"><b>CMS 이벤트 시뮬레이션</b><span>데모</span></div>
+              <label>객실 타입
+                <select id="simRoomType">
+                  <option value="standard">스탠다드</option>
+                  <option value="deluxe">디럭스</option>
+                  <option value="suite">스위트</option>
+                </select>
+              </label>
+              <div class="cab-sim-actions">
+                <button type="button" data-sim="sale">객실 판매 +1</button>
+                <button type="button" data-sim="checkin">체크인 +1</button>
+              </div>
+              <button class="cab-sim-bulk" type="button" data-sim="checkin-bulk">오늘 체크인 5실 한번에 처리</button>
+              <p>체크인 시 객실 타입별 소모 키트가 차감되고, 부족 품목은 자동발주됩니다.</p>
+            </div>
+          </section>
+
+          <section class="cab-panel cab-rules-panel">
+            <header class="cab-panel-head">
+              <div><span class="cab-panel-kicker">RULES</span><h2>자동발주 규칙</h2></div>
+              <label class="cab-switch">
+                <input type="checkbox" id="autoToggle" checked>
+                <span aria-hidden="true"></span>
+                <b class="sr-only">자동발주 사용</b>
+              </label>
+            </header>
+            <form id="rulesForm">
+              <div class="cab-rule-row"><span>발주 기준</span><b>안전재고 이하</b></div>
+              <label class="cab-field">평균 리드타임
+                <span class="cab-input-unit"><input type="number" id="leadTime" min="1" max="14" value="2"><em>일</em></span>
+              </label>
+              <label class="cab-field">자동 승인 한도
+                <span class="cab-input-unit"><input type="number" id="autoLimit" min="0" step="10000" value="300000"><em>원</em></span>
+              </label>
+              <label class="cab-field">목표 재고
+                <span class="cab-input-unit"><input type="number" id="coverageDays" min="1" max="30" value="14"><em>일</em></span>
+              </label>
+              <p class="cab-rule-note">한도 초과 발주는 <b>승인 대기</b>로 멈춥니다. 목표 재고는 일평균 소모량 기준으로 계산합니다.</p>
+              <button class="btn btn-dark btn-sm" type="submit">규칙 저장</button>
+            </form>
+          </section>
+
+          <section class="cab-panel cab-event-panel">
+            <header class="cab-panel-head">
+              <div><span class="cab-panel-kicker">EVENT LOG</span><h2>최근 이벤트</h2></div>
+              <span class="cab-live-label"><i aria-hidden="true"></i> LIVE</span>
+            </header>
+            <div class="cab-event-feed" id="eventFeed"></div>
+          </section>
         </aside>
       </div>
-    </section>
-
-    <section class="brand-section" id="about">
-      <div class="wrap">
-        <div class="brand-section-head">
-          <div><span class="eyebrow">ABOUT</span><h2>모두의 캐비닛가<br>하는 일.</h2></div>
-          <p>숙박 운영의 각 접점에서 필요한 역할을 맡는 HS OPERATION의 브랜드입니다.</p>
-        </div>
-        <div class="brand-card-grid">
-        <article class="brand-info-card"><span>01</span><h3>비품·재고</h3><p>객실·공용시설 비품을 품목별로 등록하고 교체 시점을 관리합니다.</p></article>
-        <article class="brand-info-card"><span>02</span><h3>계약·문서</h3><p>공급·렌탈·유지보수 계약을 한곳에 보관합니다.</p></article>
-        <article class="brand-info-card"><span>03</span><h3>운영 데이터</h3><p>지점별 자산과 비용을 비교할 수 있게 정리합니다.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="brand-section">
-      <div class="wrap">
-        <div class="brand-section-head">
-          <div><span class="eyebrow">OPERATIONS VIEW</span><h2>운영 데이터를<br>한눈에.</h2></div>
-          <p>자산·재고·계약·매출 기록이 흩어지지 않도록 한 화면에서 이어집니다.</p>
-        </div>
-        <div class="brand-gallery">
-          <figure class="brand-shot"><img src="../assets/img/ref/cabinet-hotel.webp" alt="숙박 시설 외관" loading="lazy"><figcaption><b>지점 운영</b>다점포 운영 데이터를 같은 기준으로 정리합니다.</figcaption></figure>
-          <figure class="brand-shot"><img src="../assets/img/ref/cabinet-room2.webp" alt="객실 운영 예시" loading="lazy"><figcaption><b>객실·시설</b>객실과 공용시설의 자산을 함께 관리합니다.</figcaption></figure>
-          <figure class="brand-shot is-wide is-screen"><img src="../assets/img/ref/cabinet-chart.webp" alt="채널별 판매 분석 화면" loading="lazy"><figcaption><b>채널별 판매·객실 현황</b>전체·숙박·대실 매출을 채널별로 비교합니다.</figcaption></figure>
-          <figure class="brand-shot is-wide is-screen"><img src="../assets/img/ref/cabinet-report.webp" alt="고객 리뷰·운영 기록 화면" loading="lazy"><figcaption><b>고객 리뷰·운영 기록</b>리뷰와 이슈를 모아 운영 기록으로 남깁니다.</figcaption></figure>
-        </div>
-      </div>
-    </section>
-
-    <section class="brand-section brand-section-soft" id="services">
-      <div class="wrap">
-        <div class="brand-section-head">
-          <div><span class="eyebrow">SERVICE</span><h2>주요 서비스.</h2></div>
-          <p>브랜드별 서비스 범위는 상담을 통해 숙소 규모와 운영 방식에 맞춰 조정합니다.</p>
-        </div>
-        <div class="brand-service-list">
-        <div class="brand-service"><span class="brand-service-num">01</span><div><b>자산 등록</b><p>객실·공용 비품의 위치와 수량 관리</p></div></div>
-        <div class="brand-service"><span class="brand-service-num">02</span><div><b>재고 알림</b><p>교체·보충 시점 알림</p></div></div>
-        <div class="brand-service"><span class="brand-service-num">03</span><div><b>계약 보관</b><p>공급·렌탈·AS 계약 이력</p></div></div>
-        </div>
-        <div class="brand-foot-note"><b>안내</b> · 이 페이지는 HS OPERATION 계열사 브랜드 소개용 데모입니다. 실제 서비스 범위·계약 조건은 상담에서 확정됩니다.</div>
-      </div>
-    </section>
+    </div>
   </main>
 
-  <footer class="p-footer">
+  <footer class="cab-footer">
     <div class="wrap">
-      <div class="footer-top">
-        <div class="footer-brand">
+      <div class="cab-footer-top">
+        <div class="cab-footer-brand">
           <img src="../assets/img/hs-operation-logo-two-line.png" alt="HS OPERATION">
-          <p>모두의 캐비닛 · HS OPERATION GROUP. 숙박업의 구매와 운영을 설계합니다.</p>
+          <p>모두의 캐비닛 · 숙박업의 구매와 재고 운영을 한 흐름으로 설계합니다.</p>
+          <span class="cab-footer-tag">HOTEL SUPPLY STORE · CMS AUTO-REPLENISH</span>
+          <p class="cab-footer-demo">본 페이지는 HS OPERATION 기획 데모입니다. 표시 단가·재고·발주 데이터는 예시입니다.</p>
         </div>
-        <div class="footer-cols">
-          <div class="footer-col"><b>BRAND</b><a href="modoo-cabinet.html">모두의 캐비닛</a><a href="#about">브랜드 소개</a><a href="#services">주요 서비스</a></div>
-          <div class="footer-col"><b>GROUP</b><a href="../index.html">모두의 솔루션</a><a href="../index.html#contact">상담·파트너</a></div>
+        <div class="cab-footer-cols">
+          <div><b>SHOP</b><a href="#catalog">전체상품</a><a href="#catalog" data-cat="linen">린넨·침구</a><a href="#catalog" data-cat="amenity">어메니티</a><a href="#catalog" data-cat="supply">청소·소모품</a></div>
+          <div><b>OPERATIONS</b><a href="#auto" data-view="auto">자동발주 센터</a><a href="#auto" data-view="auto">재고 현황</a><a href="#auto" data-view="auto">발주 현황</a><a href="#" data-guide-open>CMS 연동 가이드</a></div>
+          <div><b>GROUP</b><a href="group.html">HS OPERATION</a><a href="../index.html">모두의 솔루션</a><a href="modoo-jibaein.html">모두의 지배인</a><a href="../index.html#contact">B2B 상담</a></div>
         </div>
       </div>
-      <div class="footer-bottom">
+      <div class="cab-footer-bottom">
         <span><b>HS OPERATION GROUP</b> · 모두의 캐비닛</span>
         <span>© 2026 HS OPERATION. All rights reserved.</span>
       </div>
     </div>
   </footer>
 
-  <script src="../assets/icons.js"></script>
-  <script src="../assets/site-nav.js"></script>
-  <aside class="quick-banner" data-quick-banner aria-label="모두의 상담 배너">
-    <button class="quick-banner-close" type="button" data-banner-close aria-label="배너 닫기">×</button>
-    <div class="quick-banner-head">모두의 상담</div>
-    <a class="quick-banner-link is-kakao" href="../index.html#contact">카카오톡 상담</a>
-    <a class="quick-banner-link is-dark" href="tel:025543981">실시간 전화상담</a>
-    <a class="quick-banner-link" href="../index.html#contact">맞춤 상담 신청</a>
-    <a class="quick-banner-main" href="../compare.html">최저가 자동 비교</a>
-    <div class="quick-banner-visual"><img src="../assets/img/stay-king-banner.png" alt="숙박왕 견대표"></div>
-    <div class="quick-banner-foot"><span>24시간 상담</span><b>02-554-3981</b></div>
-  </aside>
-  <script src="../assets/quick-banner.js?v=20261204a"></script>
+  <div class="cab-layer-backdrop" id="layerBackdrop" hidden></div>
 
+  <aside class="cab-cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle" hidden>
+    <header class="cab-drawer-head">
+      <div><span>B2B ORDER</span><h2 id="cartTitle">장바구니 <b id="cartDrawerCount">0</b></h2></div>
+      <button class="cab-close" type="button" data-close-layer aria-label="장바구니 닫기"><svg class="ci" aria-hidden="true"><use href="#i-close"></use></svg></button>
+    </header>
+    <div class="cab-cart-body" id="cartBody"></div>
+    <footer class="cab-cart-foot" id="cartFoot">
+      <div class="cab-cart-sum"><span>상품 합계</span><b id="cartSubtotal">0원</b></div>
+      <div class="cab-cart-sum is-muted"><span>배송비</span><b id="cartShipping">별도</b></div>
+      <p class="cab-cart-note">VAT 포함 · 30만 원 이상 무료 배송 · 냉장/대형 품목은 별도 견적</p>
+      <button class="btn btn-lime cab-btn-block" type="button" id="checkoutBtn">발주서 요청하기</button>
+      <button class="cab-text-link cab-cart-continue" type="button" data-close-layer>계속 쇼핑하기</button>
+    </footer>
+  </aside>
+
+  <div class="cab-modal" id="productModal" role="dialog" aria-modal="true" aria-labelledby="productModalTitle" hidden>
+    <div id="productModalBody"></div>
+  </div>
+
+  <div class="cab-modal" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle" hidden>
+    <header class="cab-modal-head">
+      <div><span>B2B PURCHASE REQUEST</span><h2 id="checkoutTitle">발주서 요청</h2></div>
+      <button class="cab-close" type="button" data-close-layer aria-label="닫기"><svg class="ci" aria-hidden="true"><use href="#i-close"></use></svg></button>
+    </header>
+    <div class="cab-modal-body">
+      <form id="checkoutForm" novalidate>
+        <div class="cab-checkout-summary" id="checkoutSummary"></div>
+        <div class="cab-form-grid">
+          <label class="cab-form-field is-full">회사·숙소명 <input name="company" required placeholder="예: 모두의 호텔 강남"></label>
+          <label class="cab-form-field">담당자 <input name="name" required placeholder="이름"></label>
+          <label class="cab-form-field">연락처 <input name="phone" required inputmode="tel" placeholder="010-0000-0000"></label>
+          <label class="cab-form-field">이메일 <input name="email" type="email" placeholder="order@example.com"></label>
+          <label class="cab-form-field">납품 지점
+            <select name="property">
+              <option>모두의 호텔 강남</option>
+              <option>모두의 호텔 부산</option>
+              <option>기타 지점</option>
+            </select>
+          </label>
+          <label class="cab-form-field is-full">납품 주소 <input name="address" required placeholder="도로명 주소 + 상세"></label>
+          <label class="cab-form-field is-full">요청 사항 <textarea name="memo" placeholder="납품 시간, 포장 단위, 세금계산서 요청 등"></textarea></label>
+        </div>
+        <label class="cab-agree"><input type="checkbox" name="agree" required> <span>개인정보 수집·이용 및 발주 요청 안내에 동의합니다.</span></label>
+        <div class="cab-form-actions">
+          <small>데모에서는 실제 주문이 전송되지 않습니다. 요청서는 브라우저에만 저장됩니다.</small>
+          <button class="btn btn-lime" type="submit">발주서 요청</button>
+        </div>
+      </form>
+      <div class="cab-checkout-success" id="checkoutSuccess" hidden>
+        <span class="cab-success-mark"><svg class="ci" aria-hidden="true"><use href="#i-check"></use></svg></span>
+        <b>발주서 요청이 접수되었습니다.</b>
+        <p>요청번호 <strong id="requestNumber">-</strong> · 담당자가 재고와 납품 일정을 확인한 뒤 연락드립니다.</p>
+        <button class="btn btn-dark" type="button" data-close-layer>확인</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="cab-modal" id="cmsModal" role="dialog" aria-modal="true" aria-labelledby="cmsTitle" hidden>
+    <header class="cab-modal-head">
+      <div><span>CMS CONNECTION</span><h2 id="cmsTitle">CMS 연동 설정</h2></div>
+      <button class="cab-close" type="button" data-close-layer aria-label="닫기"><svg class="ci" aria-hidden="true"><use href="#i-close"></use></svg></button>
+    </header>
+    <div class="cab-modal-body">
+      <div class="cab-connect-status" id="connectStatus"><span></span><b>데모 모드</b><p>연동 URL을 등록하면 이벤트 릴레이 연결을 테스트할 수 있습니다.</p></div>
+      <form id="cmsForm" class="cab-form-grid">
+        <label class="cab-form-field is-full">이벤트 릴레이 URL
+          <input name="endpoint" type="url" placeholder="https://relay.example.com/cabinet/events">
+        </label>
+        <label class="cab-form-field">지점 코드
+          <select name="propertyCode"><option value="GN">GN · 강남점</option><option value="BS">BS · 부산점</option></select>
+        </label>
+        <label class="cab-form-field">API 키 <input name="apiKey" type="password" placeholder="cab_live_..."></label>
+        <div class="cab-form-field is-full">
+          <p class="cab-help">정적 페이지는 서버 웹훅을 직접 받을 수 없습니다. CMS 또는 릴레이 서버가 <code>window.ModuCabinetCMS.ingest(event)</code>를 호출하거나 <code>postMessage</code>로 이벤트를 전달해야 합니다. API 키는 데모에서 브라우저에만 저장되므로, 운영 환경에서는 서버 릴레이에 보관하세요. 자세한 계약은 <button type="button" class="cab-inline-link" data-guide-open>연동 가이드</button>에서 확인하세요.</p>
+        </div>
+        <div class="cab-form-actions is-full">
+          <button class="btn btn-outline" type="button" id="testConnection">연결 테스트</button>
+          <button class="btn btn-dark" type="submit">설정 저장</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="cab-modal" id="webhookModal" role="dialog" aria-modal="true" aria-labelledby="webhookTitle" hidden>
+    <header class="cab-modal-head">
+      <div><span>EVENT SIMULATOR</span><h2 id="webhookTitle">CMS 이벤트 테스트</h2></div>
+      <button class="cab-close" type="button" data-close-layer aria-label="닫기"><svg class="ci" aria-hidden="true"><use href="#i-close"></use></svg></button>
+    </header>
+    <div class="cab-modal-body">
+      <p class="cab-modal-lead">CMS가 보내는 이벤트를 그대로 붙여넣어 재고 차감과 자동발주를 검증합니다. 아래 이벤트는 현재 선택한 지점·객실 타입 기준으로 생성됩니다.</p>
+      <div class="cab-webhook-grid">
+        <div>
+          <label class="cab-form-field">이벤트 타입
+            <select id="webhookType">
+              <option value="checkin.completed">checkin.completed · 체크인</option>
+              <option value="reservation.created">reservation.created · 객실 판매</option>
+              <option value="inventory.adjust">inventory.adjust · 재고 조정</option>
+            </select>
+          </label>
+          <label class="cab-form-field">객실 타입
+            <select id="webhookRoomType">
+              <option value="standard">스탠다드</option>
+              <option value="deluxe">디럭스</option>
+              <option value="suite">스위트</option>
+            </select>
+          </label>
+          <label class="cab-form-field">객실 번호 <input id="webhookRoomNo" value="1203"></label>
+          <button class="btn btn-outline btn-sm" type="button" id="makeEvent">예시 이벤트 만들기</button>
+        </div>
+        <label class="cab-form-field">이벤트 JSON
+          <textarea id="webhookPayload" class="cab-code-input" spellcheck="false"></textarea>
+        </label>
+      </div>
+      <div class="cab-webhook-result" id="webhookResult" hidden></div>
+      <div class="cab-form-actions">
+        <small>처리 결과는 이벤트 로그와 재고표에 즉시 반영됩니다.</small>
+        <button class="btn btn-lime" type="button" id="runWebhook">이벤트 처리</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="cab-modal cab-modal-wide" id="guideModal" role="dialog" aria-modal="true" aria-labelledby="guideTitle" hidden>
+    <header class="cab-modal-head">
+      <div><span>INTEGRATION GUIDE</span><h2 id="guideTitle">CMS 연동 가이드</h2></div>
+      <button class="cab-close" type="button" data-close-layer aria-label="닫기"><svg class="ci" aria-hidden="true"><use href="#i-close"></use></svg></button>
+    </header>
+    <div class="cab-modal-body">
+      <div class="cab-guide-tabs" role="tablist" aria-label="연동 가이드 탭">
+        <button type="button" class="is-active" data-guide-tab="flow" role="tab" aria-selected="true">연동 흐름</button>
+        <button type="button" data-guide-tab="contract" role="tab" aria-selected="false">이벤트 계약</button>
+        <button type="button" data-guide-tab="bridge" role="tab" aria-selected="false">JS 브리지</button>
+      </div>
+      <div class="cab-guide-panel is-active" data-guide-panel="flow">
+        <div class="cab-guide-flow">
+          <div><span>CMS / PMS</span><b>예약·체크인 이벤트 발생</b><small>reservation.created · checkin.completed</small></div>
+          <i aria-hidden="true">→</i>
+          <div><span>RELAY</span><b>이벤트 정규화·서명 검증</b><small>서버 또는 브라우저 JS 브리지</small></div>
+          <i aria-hidden="true">→</i>
+          <div><span>CABINET</span><b>재고 차감·자동발주</b><small>안전재고 · 승인 한도 · 리드타임</small></div>
+        </div>
+        <ul class="cab-guide-list">
+          <li><b>01 · 이벤트 수신</b> CMS의 예약 확정/체크인 완료 이벤트를 지점 코드와 객실 타입으로 정규화합니다.</li>
+          <li><b>02 · 소모 키트 차감</b> 객실 타입별 키트(타월·어메니티·생수 등)를 가용 재고에서 차감합니다.</li>
+          <li><b>03 · 자동발주 판단</b> 가용 재고가 안전재고 이하이면 목표 재고까지 발주서를 생성합니다. 승인 한도를 넘으면 대기 상태로 둡니다.</li>
+          <li><b>04 · 공급사 전송</b> 실제 운영에서는 발주서를 공급사 API·이메일·ERP로 전송하는 서버 작업이 필요합니다. 이 데모는 발주서 생성과 승인까지 동작합니다.</li>
+        </ul>
+        <p class="cab-guide-note">정적 GitHub Pages 페이지만으로는 외부 CMS의 서버 웹훅을 직접 받을 수 없습니다. 실제 연결 시 릴레이 서버 또는 CMS 프런트에서 아래 JS 브리지를 호출하세요.</p>
+      </div>
+      <div class="cab-guide-panel" data-guide-panel="contract">
+        <p class="cab-modal-lead">권장 이벤트 형태입니다. <code>property.code</code>는 GN/BS, <code>reservation.roomType</code>은 standard/deluxe/suite를 사용합니다.</p>
+        <div class="cab-code-block is-tall">
+          <div class="cab-code-head"><span>POST /cabinet/events</span><button type="button" data-copy="contractSample"><svg class="ci" aria-hidden="true"><use href="#ci-copy"></use></svg> 복사</button></div>
+          <pre id="contractSample"></pre>
+        </div>
+        <div class="cab-guide-response">
+          <b>응답 예시</b>
+          <pre>{
+  "ok": true,
+  "deducted": [{ "sku": "bath-towel", "before": 96, "after": 94 }],
+  "orders": [{ "id": "PO-261204-001", "status": "pending" }]
+}</pre>
+        </div>
+      </div>
+      <div class="cab-guide-panel" data-guide-panel="bridge">
+        <p class="cab-modal-lead">같은 페이지, iframe, CMS 프런트에서 아래 방법으로 이벤트를 전달할 수 있습니다.</p>
+        <div class="cab-code-block">
+          <div class="cab-code-head"><span>JavaScript bridge</span><button type="button" data-copy="bridgeSample"><svg class="ci" aria-hidden="true"><use href="#ci-copy"></use></svg> 복사</button></div>
+          <pre id="bridgeSample">// 1. 직접 호출
+window.ModuCabinetCMS.ingest({
+  id: 'evt_20261204_001',
+  type: 'checkin.completed',
+  occurredAt: new Date().toISOString(),
+  property: { code: 'GN' },
+  reservation: { id: 'R-1203', roomNo: '1203', roomType: 'standard', nights: 1 }
+});
+
+// 2. iframe / 부모 창에서 전달
+targetWindow.postMessage({
+  type: 'modu-cabinet:cms-event',
+  payload: event
+}, '*');
+
+// 3. DOM 커스텀 이벤트
+document.dispatchEvent(new CustomEvent('cabinet:cms-event', { detail: event }));</pre>
+        </div>
+        <div class="cab-guide-callout"><b>서버 릴레이 예시</b><p>CMS 웹훅 → 릴레이 서버에서 서명 검증 → 이벤트 저장 → 운영자 브라우저에 SSE/WebSocket으로 전달 → 위 JS 브리지 호출. 실제 자동발주 전송은 릴레이 서버가 공급사 API로 처리합니다.</p></div>
+      </div>
+      <div class="cab-form-actions"><small>문의: HS OPERATION 사업기획팀 · 02-554-3981</small><button class="btn btn-dark" type="button" data-close-layer>닫기</button></div>
+    </div>
+  </div>
+
+  <div class="cab-toast" id="cabToast" role="status" aria-live="polite"></div>
+
+  <script src="../assets/icons.js"></script>
+  <script src="../assets/cabinet-data.js?v=20261204b"></script>
+  <script src="../assets/cabinet.js?v=20261204b"></script>
 </body>
 </html>

@@ -116,6 +116,16 @@ python -m http.server 4173
 - 견적 상태 `localStorage` 저장 + URL 상태 전달
 - 외부 CDN 없이 로컬 폰트/이미지로 동작
 
+## 모두의 캐비닛 · B2B 비품 스토어 (2026.12 추가)
+
+- `brands/modoo-cabinet.html`: 숙박 비품 스토어(린넨·타월·어메니티·소모품)와 CMS 자동발주 센터.
+- `brands/cabinet.css`, `assets/cabinet-data.js`, `assets/cabinet.js`.
+- 상품 담기 → 발주서 요청 데모, 지점별 재고·안전재고·자동발주 규칙·발주서 승인/입고.
+- CMS 이벤트 계약: `reservation.created`, `checkin.completed`, `inventory.adjust`.
+- 브라우저 연동: `window.ModuCabinetCMS.ingest(event)` 또는 `postMessage({ type: 'modu-cabinet:cms-event', payload: event })`.
+- 정적 GitHub Pages는 서버 웹훅을 직접 받을 수 없습니다. 실제 연동 시 CMS/릴레이 서버에서 이벤트를 정규화해 JS 브리지로 전달하고, 공급사 발주 전송은 서버에서 처리해야 합니다.
+- 데모 상태는 `localStorage`(`modu-cabinet-v1`)에 저장되며, 자동발주 센터의 `데모 초기화`로 복구합니다.
+
 ## 확인이 필요한 것
 
 1. **카드 할인 정책**: 7%는 예시입니다. 실제 제휴카드 할인율, 적용 상한, 대상 품목(렌탈·TV·인터넷)을 확정해야 합니다.
